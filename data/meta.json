@@ -106,10 +106,10 @@
       "ats": "greenhouse",
       "identifier": "securityscorecard",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "error": null,
-      "matched": 4,
-      "dropped_out_of_area": 0
+      "matched": 5,
+      "dropped_out_of_area": 1
     },
     {
       "company": "Okta",
@@ -146,10 +146,10 @@
       "ats": "greenhouse",
       "identifier": "opswat",
       "ok": true,
-      "count": 91,
+      "count": 93,
       "error": null,
-      "matched": 31,
-      "dropped_out_of_area": 24
+      "matched": 32,
+      "dropped_out_of_area": 25
     },
     {
       "company": "Doppel",
@@ -436,10 +436,10 @@
       "ats": "greenhouse",
       "identifier": "rubrik",
       "ok": true,
-      "count": 231,
+      "count": 238,
       "error": null,
-      "matched": 118,
-      "dropped_out_of_area": 110
+      "matched": 125,
+      "dropped_out_of_area": 117
     },
     {
       "company": "Fastly",
@@ -556,7 +556,7 @@
       "ats": "ashby",
       "identifier": "shield",
       "ok": true,
-      "count": 686,
+      "count": 685,
       "error": null,
       "matched": 97,
       "dropped_out_of_area": 73
@@ -826,7 +826,7 @@
       "ats": "greenhouse",
       "identifier": "zocdoc",
       "ok": true,
-      "count": 63,
+      "count": 62,
       "error": null,
       "matched": 13,
       "dropped_out_of_area": 11
@@ -906,7 +906,7 @@
       "ats": "ashby",
       "identifier": "tennr",
       "ok": true,
-      "count": 24,
+      "count": 23,
       "error": null,
       "matched": 10,
       "dropped_out_of_area": 10
@@ -946,7 +946,7 @@
       "ats": "greenhouse",
       "identifier": "chaosindustries",
       "ok": true,
-      "count": 189,
+      "count": 186,
       "error": null,
       "matched": 17,
       "dropped_out_of_area": 13
@@ -986,7 +986,7 @@
       "ats": "greenhouse",
       "identifier": "elastic",
       "ok": true,
-      "count": 371,
+      "count": 376,
       "error": null,
       "matched": 139,
       "dropped_out_of_area": 131
@@ -1278,7 +1278,7 @@
       "ats": "greenhouse",
       "identifier": "alta",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null,
       "matched": 4,
       "dropped_out_of_area": 2
@@ -1298,7 +1298,7 @@
       "ats": "greenhouse",
       "identifier": "amca",
       "ok": true,
-      "count": 51,
+      "count": 50,
       "error": null,
       "matched": 9,
       "dropped_out_of_area": 9
@@ -1538,7 +1538,7 @@
       "ats": "ashby",
       "identifier": "boltz",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "error": null,
       "matched": 3,
       "dropped_out_of_area": 3
@@ -1748,9 +1748,9 @@
       "ats": "greenhouse",
       "identifier": "coinbase",
       "ok": true,
-      "count": 256,
+      "count": 257,
       "error": null,
-      "matched": 54,
+      "matched": 55,
       "dropped_out_of_area": 11
     },
     {
@@ -1848,10 +1848,10 @@
       "ats": "greenhouse",
       "identifier": "databricks",
       "ok": true,
-      "count": 888,
+      "count": 889,
       "error": null,
-      "matched": 543,
-      "dropped_out_of_area": 504
+      "matched": 544,
+      "dropped_out_of_area": 505
     },
     {
       "company": "Daylight",
@@ -2047,11 +2047,11 @@
       "company": "Espresso (Translucence Research Inc)",
       "ats": "ashby",
       "identifier": "espresso",
-      "ok": true,
-      "count": 2,
-      "error": null,
-      "matched": 2,
-      "dropped_out_of_area": 2
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/espresso?includeCompensation=true",
+      "matched": 0,
+      "dropped_out_of_area": 0
     },
     {
       "company": "Ethos",
@@ -2438,7 +2438,7 @@
       "ats": "greenhouse",
       "identifier": "honor",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "error": null,
       "matched": 6,
       "dropped_out_of_area": 2
@@ -3148,7 +3148,7 @@
       "ats": "ashby",
       "identifier": "openai",
       "ok": true,
-      "count": 876,
+      "count": 877,
       "error": null,
       "matched": 334,
       "dropped_out_of_area": 308
@@ -3298,10 +3298,10 @@
       "ats": "greenhouse",
       "identifier": "pinterest",
       "ok": true,
-      "count": 165,
+      "count": 164,
       "error": null,
-      "matched": 73,
-      "dropped_out_of_area": 46
+      "matched": 72,
+      "dropped_out_of_area": 45
     },
     {
       "company": "Plaid",
@@ -3628,10 +3628,10 @@
       "ats": "greenhouse",
       "identifier": "samsara",
       "ok": true,
-      "count": 297,
+      "count": 310,
       "error": null,
-      "matched": 146,
-      "dropped_out_of_area": 87
+      "matched": 157,
+      "dropped_out_of_area": 93
     },
     {
       "company": "Sandbox VR",
@@ -3948,7 +3948,7 @@
       "ats": "greenhouse",
       "identifier": "tanium",
       "ok": true,
-      "count": 67,
+      "count": 66,
       "error": null,
       "matched": 27,
       "dropped_out_of_area": 13
@@ -4258,10 +4258,10 @@
       "ats": "greenhouse",
       "identifier": "waymo",
       "ok": true,
-      "count": 354,
+      "count": 353,
       "error": null,
-      "matched": 88,
-      "dropped_out_of_area": 85
+      "matched": 87,
+      "dropped_out_of_area": 84
     },
     {
       "company": "Westmag",
@@ -4394,9 +4394,9 @@
       "dropped_out_of_area": 2
     }
   ],
-  "any_failures": false,
+  "any_failures": true,
   "drop_out_of_area": true,
-  "dropped_out_of_area": 6086,
+  "dropped_out_of_area": 6098,
   "ambiguous_locations": [
     {
       "company": "Elastic",
@@ -4604,21 +4604,30 @@
         "had_jobs": true
       }
     ],
-    "failing": []
+    "failing": [
+      {
+        "company": "Espresso (Translucence Research Inc)",
+        "ats": "ashby",
+        "identifier": "espresso",
+        "since": "2026-11-29",
+        "new": true,
+        "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/espresso?includeCompensation=true"
+      }
+    ]
   },
   "last_run_by_ats": {
     "workday": "2026-11-22T21:19:49.452177+00:00",
-    "rippling": "2026-11-28T18:51:34.032982+00:00",
-    "greenhouse": "2026-11-28T18:51:34.032982+00:00",
-    "lever": "2026-11-28T18:51:34.032982+00:00",
-    "ashby": "2026-11-28T18:51:34.032982+00:00"
+    "rippling": "2026-11-29T19:10:31.066799+00:00",
+    "greenhouse": "2026-11-29T19:10:31.066799+00:00",
+    "lever": "2026-11-29T19:10:31.066799+00:00",
+    "ashby": "2026-11-29T19:10:31.066799+00:00"
   },
   "local_only_ats": [
     "workday"
   ],
-  "generated_at": "2026-11-28T18:51:34.426697+00:00",
+  "generated_at": "2026-11-29T19:10:31.542495+00:00",
   "prior_job_count": 2692,
-  "fresh_job_count": 1610,
-  "total_job_count": 2692,
+  "fresh_job_count": 1616,
+  "total_job_count": 2698,
   "shrink_blocked": false
 }
