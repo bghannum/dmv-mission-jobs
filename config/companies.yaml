@@ -451,6 +451,11 @@ companies:
     identifier: "rebelliondefense"   # board exists but had no open jobs on 2026-11-21
     industry: [deftech, ai]
     homepage: "https://rebelliondefense.com"
+  - name: "Lumbra"   # added 2026-12-01
+    ats: ashby
+    identifier: "lumbra"
+    industry: [deftech, ai]
+    homepage: "https://lumbra.ai"
   # Commercial companies with federal / public-sector teams
   - name: "Snowflake"
     ats: ashby

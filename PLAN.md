@@ -52,6 +52,15 @@ Phase 6 (see each phase for why).
 - "Project Manager" titles now match Program Manager (relabeled "Program / Project Manager"),
   and "Mission Manager" matches Customer Success with Engagement Manager.
 
+**Done on 2026-12-01:**
+- Added Lumbra (Ashby, `deftech` + `ai`; Arlington). At check time, 9 of its 14 jobs passed the
+  role and location filters (with the change below). 439 companies are now tracked, including
+  the 12 Workday employers.
+- "Deployment Strategist" titles now match Customer Success with Engagement Manager. Among the
+  46 `deftech` (plus Scale AI) Ashby, Greenhouse and Lever boards, 12 such jobs pass the location
+  filter (Palantir 7, Lumbra 2, Kaizen 2, Valkryn 1). 3 of Palantir's already matched
+  Solutions Architect, so 9 are new.
+
 **Suggested next steps, in order:**
 1. **Finish Phase 3.** Refresh the Workday boards about weekly from your machine:
    `python scripts/scrape_workday.py --push`. The site shows when it last ran. The 2026-11-22
@@ -83,7 +92,7 @@ Phase 6 (see each phase for why).
    building anything.
 
 **Where things live (as built):**
-- **Config:** `config/companies.yaml` (426 companies: Shane's 91, the Phase 2 named companies, then the a16z ones, each under a comment header), `candidates.yaml`, `needs_adapter.yaml`, `roles.yaml`, `locations.yaml`, `tags.yaml` and `settings.yaml`. `rejected.yaml` and `seed_sources.yaml` don't exist yet.
+- **Config:** `config/companies.yaml` (439 companies: Shane's 91, the Phase 2 named companies, then the a16z ones, each under a comment header), `candidates.yaml`, `needs_adapter.yaml`, `roles.yaml`, `locations.yaml`, `tags.yaml` and `settings.yaml`. `rejected.yaml` and `seed_sources.yaml` don't exist yet.
 - **Scraper:** `scraper/`. `location.py` holds the DMV-or-remote model and the Washington rules, `tagging.py` holds clearance and public sector, `health.py` holds the board health check, and `seeder/` holds the a16z source, the ATS prober and industry suggestions. Industry values are `INDUSTRY_VOCAB` in `scraper/models.py`.
 - **Scripts:** `scripts/verify_company.py` checks one company's board before it's added (job count, role and location survivors, sample titles, a ready `companies.yaml` entry). `scripts/seed_a16z.py` (rerun: `python scripts/seed_a16z.py`; add `--apply` to write config). Its probe cache and a16z page copies live in `.cache/seeder/` (gitignored), so reruns are almost free.
 - **Docs:** `docs/seed_sources.md` records which discovery sources are allowed and why. portfoliojobs.a16z.com is **not** allowed (Consider's terms).
