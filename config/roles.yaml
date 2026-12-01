@@ -85,7 +85,7 @@ umbrellas:
     roles:
       customer_success:
         label: "Customer Success"
-        include_keywords: ["customer success", "client success", "customer experience", "customer outcomes", "mission success", "customer operations", "implementation manager", "deployment manager", "engagement manager", "mission manager", "technical account manager"]
+        include_keywords: ["customer success", "client success", "customer experience", "customer outcomes", "mission success", "customer operations", "implementation manager", "deployment manager", "engagement manager", "mission manager", "deployment strategist", "technical account manager"]
         exclude_keywords: ["customer support specialist", "support engineer", "marketing"]
 
   design:

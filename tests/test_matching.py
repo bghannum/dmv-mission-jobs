@@ -50,6 +50,10 @@ UMBRELLAS, LEVELS = load_roles()
         ("Mission Manager", "customer", "customer_success"),
         ("Counternarcotics and Transnational Organized Crime Mission Manager", "customer",
          "customer_success"),
+        # Decided 2026-12-01: Deployment Strategist with Engagement Manager.
+        ("Deployment Strategist (TS/SCI Clearance Required)", "customer", "customer_success"),
+        ("Deployment Strategist, Intel (TS/SCI with CI Polygraph Required)", "customer",
+         "customer_success"),
         ("Senior Project Manager", "program", "program_manager"),
         ("IT Project Manager", "program", "program_manager"),
         ("Project Management Support SME", "program", "program_manager"),
