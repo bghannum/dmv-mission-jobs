@@ -6,9 +6,9 @@
       "ats": "ashby",
       "identifier": "horizon3ai",
       "ok": true,
-      "count": 203,
+      "count": 202,
       "error": null,
-      "matched": 94,
+      "matched": 93,
       "dropped_out_of_area": 43
     },
     {
@@ -48,15 +48,15 @@
       "ok": true,
       "count": 41,
       "error": null,
-      "matched": 23,
-      "dropped_out_of_area": 4
+      "matched": 24,
+      "dropped_out_of_area": 5
     },
     {
       "company": "Vannevar Labs",
       "ats": "greenhouse",
       "identifier": "vannevarlabs",
       "ok": true,
-      "count": 35,
+      "count": 34,
       "error": null,
       "matched": 10,
       "dropped_out_of_area": 1
@@ -66,9 +66,9 @@
       "ats": "greenhouse",
       "identifier": "leolabsinc",
       "ok": true,
-      "count": 41,
+      "count": 43,
       "error": null,
-      "matched": 4,
+      "matched": 5,
       "dropped_out_of_area": 0
     },
     {
@@ -86,7 +86,7 @@
       "ats": "greenhouse",
       "identifier": "raft",
       "ok": true,
-      "count": 29,
+      "count": 27,
       "error": null,
       "matched": 5,
       "dropped_out_of_area": 3
@@ -96,10 +96,10 @@
       "ats": "greenhouse",
       "identifier": "endorlabs",
       "ok": true,
-      "count": 37,
+      "count": 35,
       "error": null,
-      "matched": 15,
-      "dropped_out_of_area": 11
+      "matched": 14,
+      "dropped_out_of_area": 10
     },
     {
       "company": "SecurityScorecard",
@@ -116,10 +116,10 @@
       "ats": "greenhouse",
       "identifier": "okta",
       "ok": true,
-      "count": 358,
+      "count": 351,
       "error": null,
       "matched": 144,
-      "dropped_out_of_area": 119
+      "dropped_out_of_area": 120
     },
     {
       "company": "Huntress",
@@ -136,7 +136,7 @@
       "ats": "greenhouse",
       "identifier": "keepersecurity",
       "ok": true,
-      "count": 97,
+      "count": 95,
       "error": null,
       "matched": 43,
       "dropped_out_of_area": 21
@@ -166,7 +166,7 @@
       "ats": "ashby",
       "identifier": "xbowcareers",
       "ok": true,
-      "count": 6,
+      "count": 7,
       "error": null,
       "matched": 2,
       "dropped_out_of_area": 0
@@ -176,7 +176,7 @@
       "ats": "ashby",
       "identifier": "method.security",
       "ok": true,
-      "count": 13,
+      "count": 14,
       "error": null,
       "matched": 6,
       "dropped_out_of_area": 1
@@ -216,7 +216,7 @@
       "ats": "lever",
       "identifier": "uvcyber",
       "ok": true,
-      "count": 17,
+      "count": 16,
       "error": null,
       "matched": 2,
       "dropped_out_of_area": 0
@@ -226,10 +226,10 @@
       "ats": "lever",
       "identifier": "spinai",
       "ok": true,
-      "count": 9,
+      "count": 7,
       "error": null,
-      "matched": 3,
-      "dropped_out_of_area": 3
+      "matched": 2,
+      "dropped_out_of_area": 2
     },
     {
       "company": "Abnormal AI",
@@ -246,9 +246,9 @@
       "ats": "greenhouse",
       "identifier": "chainguard",
       "ok": true,
-      "count": 102,
+      "count": 104,
       "error": null,
-      "matched": 58,
+      "matched": 59,
       "dropped_out_of_area": 33
     },
     {
@@ -256,9 +256,9 @@
       "ats": "ashby",
       "identifier": "vanta",
       "ok": true,
-      "count": 56,
+      "count": 50,
       "error": null,
-      "matched": 35,
+      "matched": 30,
       "dropped_out_of_area": 18
     },
     {
@@ -266,17 +266,17 @@
       "ats": "ashby",
       "identifier": "1password",
       "ok": true,
-      "count": 72,
+      "count": 70,
       "error": null,
-      "matched": 28,
-      "dropped_out_of_area": 19
+      "matched": 27,
+      "dropped_out_of_area": 18
     },
     {
       "company": "Tailscale",
       "ats": "greenhouse",
       "identifier": "tailscale",
       "ok": true,
-      "count": 90,
+      "count": 91,
       "error": null,
       "matched": 36,
       "dropped_out_of_area": 24
@@ -288,8 +288,8 @@
       "ok": true,
       "count": 19,
       "error": null,
-      "matched": 9,
-      "dropped_out_of_area": 5
+      "matched": 8,
+      "dropped_out_of_area": 4
     },
     {
       "company": "Semgrep",
@@ -316,10 +316,10 @@
       "ats": "ashby",
       "identifier": "socket",
       "ok": true,
-      "count": 24,
+      "count": 22,
       "error": null,
-      "matched": 14,
-      "dropped_out_of_area": 4
+      "matched": 13,
+      "dropped_out_of_area": 3
     },
     {
       "company": "Material Security",
@@ -356,7 +356,7 @@
       "ats": "ashby",
       "identifier": "hackerone",
       "ok": true,
-      "count": 13,
+      "count": 14,
       "error": null,
       "matched": 5,
       "dropped_out_of_area": 0
@@ -366,30 +366,30 @@
       "ats": "greenhouse",
       "identifier": "corelight",
       "ok": true,
-      "count": 14,
+      "count": 15,
       "error": null,
-      "matched": 8,
-      "dropped_out_of_area": 8
+      "matched": 9,
+      "dropped_out_of_area": 9
     },
     {
       "company": "Cribl",
       "ats": "greenhouse",
       "identifier": "cribl",
-      "ok": true,
-      "count": 73,
-      "error": null,
-      "matched": 22,
-      "dropped_out_of_area": 14
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true",
+      "matched": 0,
+      "dropped_out_of_area": 0
     },
     {
       "company": "Socure",
       "ats": "ashby",
       "identifier": "socure",
       "ok": true,
-      "count": 81,
+      "count": 82,
       "error": null,
-      "matched": 26,
-      "dropped_out_of_area": 17
+      "matched": 27,
+      "dropped_out_of_area": 19
     },
     {
       "company": "Censys",
@@ -416,7 +416,7 @@
       "ats": "ashby",
       "identifier": "tracebit",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "error": null,
       "matched": 2,
       "dropped_out_of_area": 2
@@ -426,39 +426,39 @@
       "ats": "greenhouse",
       "identifier": "cloudflare",
       "ok": true,
-      "count": 540,
+      "count": 541,
       "error": null,
-      "matched": 297,
-      "dropped_out_of_area": 297
+      "matched": 299,
+      "dropped_out_of_area": 299
     },
     {
       "company": "Rubrik",
       "ats": "greenhouse",
       "identifier": "rubrik",
       "ok": true,
-      "count": 230,
+      "count": 229,
       "error": null,
-      "matched": 130,
-      "dropped_out_of_area": 119
+      "matched": 131,
+      "dropped_out_of_area": 121
     },
     {
       "company": "Fastly",
       "ats": "greenhouse",
       "identifier": "fastly",
       "ok": true,
-      "count": 50,
+      "count": 48,
       "error": null,
-      "matched": 16,
-      "dropped_out_of_area": 16
+      "matched": 14,
+      "dropped_out_of_area": 14
     },
     {
       "company": "SentinelOne",
       "ats": "greenhouse",
       "identifier": "sentinellabs",
       "ok": true,
-      "count": 227,
+      "count": 213,
       "error": null,
-      "matched": 78,
+      "matched": 77,
       "dropped_out_of_area": 48
     },
     {
@@ -466,7 +466,7 @@
       "ats": "greenhouse",
       "identifier": "machindustries",
       "ok": true,
-      "count": 189,
+      "count": 190,
       "error": null,
       "matched": 8,
       "dropped_out_of_area": 8
@@ -476,7 +476,7 @@
       "ats": "greenhouse",
       "identifier": "trueanomalyinc",
       "ok": true,
-      "count": 213,
+      "count": 216,
       "error": null,
       "matched": 25,
       "dropped_out_of_area": 16
@@ -496,9 +496,9 @@
       "ats": "ashby",
       "identifier": "skydio",
       "ok": true,
-      "count": 186,
+      "count": 184,
       "error": null,
-      "matched": 49,
+      "matched": 47,
       "dropped_out_of_area": 22
     },
     {
@@ -506,7 +506,7 @@
       "ats": "ashby",
       "identifier": "applied",
       "ok": true,
-      "count": 321,
+      "count": 313,
       "error": null,
       "matched": 60,
       "dropped_out_of_area": 60
@@ -516,7 +516,7 @@
       "ats": "ashby",
       "identifier": "harmattan-ai",
       "ok": true,
-      "count": 199,
+      "count": 205,
       "error": null,
       "matched": 16,
       "dropped_out_of_area": 16
@@ -536,7 +536,7 @@
       "ats": "ashby",
       "identifier": "havocai",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
       "matched": 1,
       "dropped_out_of_area": 1
@@ -546,7 +546,7 @@
       "ats": "ashby",
       "identifier": "9-mothers",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null,
       "matched": 0,
       "dropped_out_of_area": 0
@@ -558,8 +558,8 @@
       "ok": true,
       "count": 702,
       "error": null,
-      "matched": 99,
-      "dropped_out_of_area": 74
+      "matched": 102,
+      "dropped_out_of_area": 77
     },
     {
       "company": "Skyways",
@@ -686,17 +686,17 @@
       "ats": "ashby",
       "identifier": "abridge",
       "ok": true,
-      "count": 35,
+      "count": 33,
       "error": null,
-      "matched": 2,
-      "dropped_out_of_area": 0
+      "matched": 3,
+      "dropped_out_of_area": 1
     },
     {
       "company": "Ambience Healthcare",
       "ats": "ashby",
       "identifier": "ambiencehealthcare",
       "ok": true,
-      "count": 18,
+      "count": 17,
       "error": null,
       "matched": 7,
       "dropped_out_of_area": 4
@@ -706,17 +706,17 @@
       "ats": "ashby",
       "identifier": "commure",
       "ok": true,
-      "count": 78,
+      "count": 72,
       "error": null,
-      "matched": 17,
-      "dropped_out_of_area": 11
+      "matched": 14,
+      "dropped_out_of_area": 9
     },
     {
       "company": "Bayesian Health",
       "ats": "ashby",
       "identifier": "bayesianhealth",
       "ok": true,
-      "count": 6,
+      "count": 3,
       "error": null,
       "matched": 1,
       "dropped_out_of_area": 0
@@ -726,7 +726,7 @@
       "ats": "ashby",
       "identifier": "healthleap",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "error": null,
       "matched": 6,
       "dropped_out_of_area": 4
@@ -746,7 +746,7 @@
       "ats": "ashby",
       "identifier": "kivo-health",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
       "matched": 1,
       "dropped_out_of_area": 1
@@ -756,9 +756,9 @@
       "ats": "greenhouse",
       "identifier": "acuitymd",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "error": null,
-      "matched": 4,
+      "matched": 5,
       "dropped_out_of_area": 0
     },
     {
@@ -766,9 +766,9 @@
       "ats": "greenhouse",
       "identifier": "twinhealth",
       "ok": true,
-      "count": 40,
+      "count": 39,
       "error": null,
-      "matched": 13,
+      "matched": 12,
       "dropped_out_of_area": 3
     },
     {
@@ -776,7 +776,7 @@
       "ats": "greenhouse",
       "identifier": "formhealth",
       "ok": true,
-      "count": 14,
+      "count": 15,
       "error": null,
       "matched": 1,
       "dropped_out_of_area": 0
@@ -796,9 +796,9 @@
       "ats": "greenhouse",
       "identifier": "jukeboxhealth",
       "ok": true,
-      "count": 35,
+      "count": 34,
       "error": null,
-      "matched": 4,
+      "matched": 3,
       "dropped_out_of_area": 3
     },
     {
@@ -826,10 +826,10 @@
       "ats": "greenhouse",
       "identifier": "zocdoc",
       "ok": true,
-      "count": 65,
+      "count": 64,
       "error": null,
-      "matched": 16,
-      "dropped_out_of_area": 11
+      "matched": 17,
+      "dropped_out_of_area": 12
     },
     {
       "company": "Maven Clinic",
@@ -838,18 +838,18 @@
       "ok": true,
       "count": 33,
       "error": null,
-      "matched": 8,
-      "dropped_out_of_area": 1
+      "matched": 9,
+      "dropped_out_of_area": 2
     },
     {
       "company": "Komodo Health",
       "ats": "greenhouse",
       "identifier": "komodohealth",
       "ok": true,
-      "count": 19,
+      "count": 18,
       "error": null,
-      "matched": 8,
-      "dropped_out_of_area": 8
+      "matched": 7,
+      "dropped_out_of_area": 7
     },
     {
       "company": "Garner Health",
@@ -866,7 +866,7 @@
       "ats": "lever",
       "identifier": "includedhealth",
       "ok": true,
-      "count": 40,
+      "count": 28,
       "error": null,
       "matched": 0,
       "dropped_out_of_area": 0
@@ -876,17 +876,17 @@
       "ats": "ashby",
       "identifier": "talkiatry",
       "ok": true,
-      "count": 184,
+      "count": 182,
       "error": null,
-      "matched": 22,
-      "dropped_out_of_area": 15
+      "matched": 20,
+      "dropped_out_of_area": 13
     },
     {
       "company": "Lyra Health",
       "ats": "lever",
       "identifier": "lyrahealth",
       "ok": true,
-      "count": 408,
+      "count": 405,
       "error": null,
       "matched": 15,
       "dropped_out_of_area": 1
@@ -896,7 +896,7 @@
       "ats": "ashby",
       "identifier": "candidhealth",
       "ok": true,
-      "count": 30,
+      "count": 29,
       "error": null,
       "matched": 14,
       "dropped_out_of_area": 14
@@ -906,10 +906,10 @@
       "ats": "ashby",
       "identifier": "tennr",
       "ok": true,
-      "count": 24,
+      "count": 25,
       "error": null,
-      "matched": 10,
-      "dropped_out_of_area": 10
+      "matched": 9,
+      "dropped_out_of_area": 9
     },
     {
       "company": "Palantir",
@@ -926,10 +926,10 @@
       "ats": "greenhouse",
       "identifier": "scaleai",
       "ok": true,
-      "count": 160,
+      "count": 159,
       "error": null,
-      "matched": 65,
-      "dropped_out_of_area": 47
+      "matched": 64,
+      "dropped_out_of_area": 46
     },
     {
       "company": "Epirus",
@@ -946,7 +946,7 @@
       "ats": "greenhouse",
       "identifier": "chaosindustries",
       "ok": true,
-      "count": 188,
+      "count": 184,
       "error": null,
       "matched": 22,
       "dropped_out_of_area": 14
@@ -976,27 +976,27 @@
       "ats": "ashby",
       "identifier": "snowflake",
       "ok": true,
-      "count": 399,
+      "count": 400,
       "error": null,
-      "matched": 123,
-      "dropped_out_of_area": 118
+      "matched": 121,
+      "dropped_out_of_area": 116
     },
     {
       "company": "Zscaler",
       "ats": "greenhouse",
       "identifier": "zscaler",
       "ok": true,
-      "count": 369,
+      "count": 364,
       "error": null,
-      "matched": 159,
-      "dropped_out_of_area": 133
+      "matched": 156,
+      "dropped_out_of_area": 131
     },
     {
       "company": "Elastic",
       "ats": "greenhouse",
       "identifier": "elastic",
       "ok": true,
-      "count": 366,
+      "count": 372,
       "error": null,
       "matched": 131,
       "dropped_out_of_area": 124
@@ -1006,9 +1006,9 @@
       "ats": "greenhouse",
       "identifier": "mongodb",
       "ok": true,
-      "count": 432,
+      "count": 433,
       "error": null,
-      "matched": 187,
+      "matched": 189,
       "dropped_out_of_area": 182
     },
     {
@@ -1016,20 +1016,20 @@
       "ats": "greenhouse",
       "identifier": "datadog",
       "ok": true,
-      "count": 392,
+      "count": 390,
       "error": null,
-      "matched": 203,
-      "dropped_out_of_area": 198
+      "matched": 202,
+      "dropped_out_of_area": 197
     },
     {
       "company": "GitLab",
       "ats": "greenhouse",
       "identifier": "gitlab",
       "ok": true,
-      "count": 231,
+      "count": 230,
       "error": null,
-      "matched": 116,
-      "dropped_out_of_area": 63
+      "matched": 113,
+      "dropped_out_of_area": 62
     },
     {
       "company": "Leidos",
@@ -1198,9 +1198,9 @@
       "ats": "greenhouse",
       "identifier": "affirm",
       "ok": true,
-      "count": 226,
+      "count": 230,
       "error": null,
-      "matched": 75,
+      "matched": 76,
       "dropped_out_of_area": 47
     },
     {
@@ -1208,10 +1208,10 @@
       "ats": "greenhouse",
       "identifier": "airbnb",
       "ok": true,
-      "count": 191,
+      "count": 193,
       "error": null,
-      "matched": 37,
-      "dropped_out_of_area": 34
+      "matched": 38,
+      "dropped_out_of_area": 35
     },
     {
       "company": "AirGarage",
@@ -1228,7 +1228,7 @@
       "ats": "ashby",
       "identifier": "akasa",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null,
       "matched": 4,
       "dropped_out_of_area": 4
@@ -1238,9 +1238,9 @@
       "ats": "ashby",
       "identifier": "alchemy",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "error": null,
-      "matched": 6,
+      "matched": 5,
       "dropped_out_of_area": 4
     },
     {
@@ -1307,11 +1307,11 @@
       "company": "Amca",
       "ats": "greenhouse",
       "identifier": "amca",
-      "ok": true,
-      "count": 6,
-      "error": null,
-      "matched": 2,
-      "dropped_out_of_area": 2
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/amca/jobs?content=true",
+      "matched": 0,
+      "dropped_out_of_area": 0
     },
     {
       "company": "Anchorage",
@@ -1328,10 +1328,10 @@
       "ats": "greenhouse",
       "identifier": "andurilindustries",
       "ok": true,
-      "count": 2603,
+      "count": 2604,
       "error": null,
-      "matched": 305,
-      "dropped_out_of_area": 249
+      "matched": 295,
+      "dropped_out_of_area": 239
     },
     {
       "company": "Anyscale",
@@ -1348,10 +1348,10 @@
       "ats": "ashby",
       "identifier": "apollo",
       "ok": true,
-      "count": 36,
+      "count": 30,
       "error": null,
-      "matched": 15,
-      "dropped_out_of_area": 13
+      "matched": 10,
+      "dropped_out_of_area": 8
     },
     {
       "company": "Aptos",
@@ -1388,7 +1388,7 @@
       "ats": "ashby",
       "identifier": "armadin",
       "ok": true,
-      "count": 33,
+      "count": 32,
       "error": null,
       "matched": 6,
       "dropped_out_of_area": 5
@@ -1398,10 +1398,10 @@
       "ats": "greenhouse",
       "identifier": "asana",
       "ok": true,
-      "count": 111,
+      "count": 110,
       "error": null,
-      "matched": 42,
-      "dropped_out_of_area": 41
+      "matched": 39,
+      "dropped_out_of_area": 39
     },
     {
       "company": "ASI",
@@ -1448,7 +1448,7 @@
       "ats": "ashby",
       "identifier": "atlys",
       "ok": true,
-      "count": 29,
+      "count": 25,
       "error": null,
       "matched": 8,
       "dropped_out_of_area": 8
@@ -1458,7 +1458,7 @@
       "ats": "greenhouse",
       "identifier": "atoms",
       "ok": true,
-      "count": 153,
+      "count": 151,
       "error": null,
       "matched": 28,
       "dropped_out_of_area": 28
@@ -1468,7 +1468,7 @@
       "ats": "greenhouse",
       "identifier": "azragames",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
       "matched": 0,
       "dropped_out_of_area": 0
@@ -1508,7 +1508,7 @@
       "ats": "ashby",
       "identifier": "belisar",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
       "matched": 2,
       "dropped_out_of_area": 1
@@ -1518,10 +1518,10 @@
       "ats": "ashby",
       "identifier": "benchling",
       "ok": true,
-      "count": 61,
+      "count": 59,
       "error": null,
-      "matched": 29,
-      "dropped_out_of_area": 29
+      "matched": 28,
+      "dropped_out_of_area": 28
     },
     {
       "company": "Boku",
@@ -1578,9 +1578,9 @@
       "ats": "greenhouse",
       "identifier": "branch",
       "ok": true,
-      "count": 9,
+      "count": 12,
       "error": null,
-      "matched": 4,
+      "matched": 5,
       "dropped_out_of_area": 0
     },
     {
@@ -1628,10 +1628,10 @@
       "ats": "greenhouse",
       "identifier": "carta",
       "ok": true,
-      "count": 81,
+      "count": 76,
       "error": null,
-      "matched": 19,
-      "dropped_out_of_area": 19
+      "matched": 18,
+      "dropped_out_of_area": 18
     },
     {
       "company": "Character.AI",
@@ -1678,7 +1678,7 @@
       "ats": "ashby",
       "identifier": "circle",
       "ok": true,
-      "count": 3,
+      "count": 2,
       "error": null,
       "matched": 1,
       "dropped_out_of_area": 0
@@ -1728,7 +1728,7 @@
       "ats": "greenhouse",
       "identifier": "clutch",
       "ok": true,
-      "count": 79,
+      "count": 77,
       "error": null,
       "matched": 8,
       "dropped_out_of_area": 8
@@ -1740,7 +1740,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "matched": 0,
+      "matched": 1,
       "dropped_out_of_area": 0
     },
     {
@@ -1748,20 +1748,20 @@
       "ats": "ashby",
       "identifier": "cognition",
       "ok": true,
-      "count": 127,
+      "count": 126,
       "error": null,
-      "matched": 43,
-      "dropped_out_of_area": 37
+      "matched": 42,
+      "dropped_out_of_area": 36
     },
     {
       "company": "Coinbase",
       "ats": "greenhouse",
       "identifier": "coinbase",
       "ok": true,
-      "count": 259,
+      "count": 253,
       "error": null,
-      "matched": 54,
-      "dropped_out_of_area": 9
+      "matched": 53,
+      "dropped_out_of_area": 10
     },
     {
       "company": "Compound",
@@ -1788,7 +1788,7 @@
       "ats": "ashby",
       "identifier": "convex-dev",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null,
       "matched": 2,
       "dropped_out_of_area": 2
@@ -1798,7 +1798,7 @@
       "ats": "ashby",
       "identifier": "cowboyspace",
       "ok": true,
-      "count": 70,
+      "count": 71,
       "error": null,
       "matched": 1,
       "dropped_out_of_area": 1
@@ -1818,7 +1818,7 @@
       "ats": "greenhouse",
       "identifier": "crossriverbank",
       "ok": true,
-      "count": 37,
+      "count": 38,
       "error": null,
       "matched": 4,
       "dropped_out_of_area": 3
@@ -1858,10 +1858,10 @@
       "ats": "greenhouse",
       "identifier": "databricks",
       "ok": true,
-      "count": 845,
+      "count": 838,
       "error": null,
       "matched": 535,
-      "dropped_out_of_area": 498
+      "dropped_out_of_area": 497
     },
     {
       "company": "Daylight",
@@ -1880,8 +1880,8 @@
       "ok": true,
       "count": 90,
       "error": null,
-      "matched": 33,
-      "dropped_out_of_area": 29
+      "matched": 32,
+      "dropped_out_of_area": 27
     },
     {
       "company": "Descript",
@@ -1930,7 +1930,7 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "matched": 4,
+      "matched": 3,
       "dropped_out_of_area": 1
     },
     {
@@ -1938,10 +1938,10 @@
       "ats": "lever",
       "identifier": "doxel",
       "ok": true,
-      "count": 13,
+      "count": 12,
       "error": null,
-      "matched": 5,
-      "dropped_out_of_area": 4
+      "matched": 6,
+      "dropped_out_of_area": 5
     },
     {
       "company": "Dyno Therapeutics",
@@ -1968,10 +1968,10 @@
       "ats": "greenhouse",
       "identifier": "earnin",
       "ok": true,
-      "count": 27,
+      "count": 28,
       "error": null,
-      "matched": 9,
-      "dropped_out_of_area": 9
+      "matched": 10,
+      "dropped_out_of_area": 10
     },
     {
       "company": "Ease Health",
@@ -1998,9 +1998,9 @@
       "ats": "ashby",
       "identifier": "elevenlabs",
       "ok": true,
-      "count": 95,
+      "count": 91,
       "error": null,
-      "matched": 50,
+      "matched": 49,
       "dropped_out_of_area": 27
     },
     {
@@ -2048,9 +2048,9 @@
       "ats": "greenhouse",
       "identifier": "erasca",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "matched": 1,
+      "matched": 0,
       "dropped_out_of_area": 0
     },
     {
@@ -2078,9 +2078,9 @@
       "ats": "greenhouse",
       "identifier": "eve",
       "ok": true,
-      "count": 14,
+      "count": 16,
       "error": null,
-      "matched": 8,
+      "matched": 9,
       "dropped_out_of_area": 5
     },
     {
@@ -2138,10 +2138,10 @@
       "ats": "greenhouse",
       "identifier": "figma",
       "ok": true,
-      "count": 132,
+      "count": 134,
       "error": null,
-      "matched": 45,
-      "dropped_out_of_area": 45
+      "matched": 46,
+      "dropped_out_of_area": 46
     },
     {
       "company": "Filmhub",
@@ -2168,10 +2168,10 @@
       "ats": "greenhouse",
       "identifier": "fivetran",
       "ok": true,
-      "count": 183,
+      "count": 179,
       "error": null,
-      "matched": 69,
-      "dropped_out_of_area": 68
+      "matched": 68,
+      "dropped_out_of_area": 67
     },
     {
       "company": "Fleek",
@@ -2248,10 +2248,10 @@
       "ats": "greenhouse",
       "identifier": "forwardnetworks",
       "ok": true,
-      "count": 21,
+      "count": 23,
       "error": null,
-      "matched": 12,
-      "dropped_out_of_area": 10
+      "matched": 14,
+      "dropped_out_of_area": 11
     },
     {
       "company": "Foundation",
@@ -2268,7 +2268,7 @@
       "ats": "greenhouse",
       "identifier": "freenome",
       "ok": true,
-      "count": 25,
+      "count": 24,
       "error": null,
       "matched": 6,
       "dropped_out_of_area": 1
@@ -2278,7 +2278,7 @@
       "ats": "ashby",
       "identifier": "furtherai",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null,
       "matched": 3,
       "dropped_out_of_area": 3
@@ -2288,10 +2288,10 @@
       "ats": "ashby",
       "identifier": "gamma",
       "ok": true,
-      "count": 21,
+      "count": 18,
       "error": null,
-      "matched": 8,
-      "dropped_out_of_area": 8
+      "matched": 5,
+      "dropped_out_of_area": 5
     },
     {
       "company": "General Medicine",
@@ -2348,20 +2348,20 @@
       "ats": "ashby",
       "identifier": "glow",
       "ok": true,
-      "count": 31,
+      "count": 30,
       "error": null,
-      "matched": 27,
-      "dropped_out_of_area": 8
+      "matched": 26,
+      "dropped_out_of_area": 7
     },
     {
       "company": "gooddata.ai",
       "ats": "ashby",
       "identifier": "gooddata",
       "ok": true,
-      "count": 10,
+      "count": 11,
       "error": null,
-      "matched": 6,
-      "dropped_out_of_area": 6
+      "matched": 7,
+      "dropped_out_of_area": 7
     },
     {
       "company": "Greenlight",
@@ -2398,19 +2398,19 @@
       "ats": "ashby",
       "identifier": "harvey",
       "ok": true,
-      "count": 366,
+      "count": 357,
       "error": null,
-      "matched": 140,
-      "dropped_out_of_area": 135
+      "matched": 139,
+      "dropped_out_of_area": 134
     },
     {
       "company": "Headway",
       "ats": "ashby",
       "identifier": "headway",
       "ok": true,
-      "count": 80,
+      "count": 79,
       "error": null,
-      "matched": 25,
+      "matched": 24,
       "dropped_out_of_area": 6
     },
     {
@@ -2438,9 +2438,9 @@
       "ats": "ashby",
       "identifier": "hex",
       "ok": true,
-      "count": 45,
+      "count": 46,
       "error": null,
-      "matched": 16,
+      "matched": 17,
       "dropped_out_of_area": 9
     },
     {
@@ -2478,10 +2478,10 @@
       "ats": "ashby",
       "identifier": "illumio",
       "ok": true,
-      "count": 87,
+      "count": 85,
       "error": null,
-      "matched": 28,
-      "dropped_out_of_area": 24
+      "matched": 27,
+      "dropped_out_of_area": 23
     },
     {
       "company": "Imply",
@@ -2568,7 +2568,7 @@
       "ats": "ashby",
       "identifier": "insitro",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "error": null,
       "matched": 1,
       "dropped_out_of_area": 1
@@ -2580,7 +2580,7 @@
       "ok": true,
       "count": 104,
       "error": null,
-      "matched": 34,
+      "matched": 32,
       "dropped_out_of_area": 15
     },
     {
@@ -2638,7 +2638,7 @@
       "ats": "ashby",
       "identifier": "kalshi",
       "ok": true,
-      "count": 41,
+      "count": 42,
       "error": null,
       "matched": 9,
       "dropped_out_of_area": 8
@@ -2648,7 +2648,7 @@
       "ats": "lever",
       "identifier": "kavak",
       "ok": true,
-      "count": 4,
+      "count": 2,
       "error": null,
       "matched": 0,
       "dropped_out_of_area": 0
@@ -2668,7 +2668,7 @@
       "ats": "ashby",
       "identifier": "kindred",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null,
       "matched": 3,
       "dropped_out_of_area": 0
@@ -2708,7 +2708,7 @@
       "ats": "ashby",
       "identifier": "kong",
       "ok": true,
-      "count": 120,
+      "count": 121,
       "error": null,
       "matched": 79,
       "dropped_out_of_area": 73
@@ -2798,7 +2798,7 @@
       "ats": "ashby",
       "identifier": "lio",
       "ok": true,
-      "count": 30,
+      "count": 31,
       "error": null,
       "matched": 14,
       "dropped_out_of_area": 14
@@ -2838,7 +2838,7 @@
       "ats": "ashby",
       "identifier": "lumos",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null,
       "matched": 3,
       "dropped_out_of_area": 0
@@ -2850,15 +2850,15 @@
       "ok": true,
       "count": 147,
       "error": null,
-      "matched": 36,
-      "dropped_out_of_area": 36
+      "matched": 35,
+      "dropped_out_of_area": 35
     },
     {
       "company": "Mariana Minerals",
       "ats": "ashby",
       "identifier": "marianaminerals",
       "ok": true,
-      "count": 95,
+      "count": 93,
       "error": null,
       "matched": 12,
       "dropped_out_of_area": 12
@@ -2918,9 +2918,9 @@
       "ats": "greenhouse",
       "identifier": "mercury",
       "ok": true,
-      "count": 67,
+      "count": 65,
       "error": null,
-      "matched": 18,
+      "matched": 17,
       "dropped_out_of_area": 4
     },
     {
@@ -2928,10 +2928,10 @@
       "ats": "greenhouse",
       "identifier": "method",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "error": null,
-      "matched": 4,
-      "dropped_out_of_area": 3
+      "matched": 3,
+      "dropped_out_of_area": 2
     },
     {
       "company": "Midstream Health",
@@ -2948,7 +2948,7 @@
       "ats": "ashby",
       "identifier": "mindrobotics",
       "ok": true,
-      "count": 38,
+      "count": 37,
       "error": null,
       "matched": 7,
       "dropped_out_of_area": 7
@@ -2968,7 +2968,7 @@
       "ats": "ashby",
       "identifier": "mirage",
       "ok": true,
-      "count": 14,
+      "count": 15,
       "error": null,
       "matched": 3,
       "dropped_out_of_area": 3
@@ -3048,10 +3048,10 @@
       "ats": "ashby",
       "identifier": "motherduck",
       "ok": true,
-      "count": 5,
+      "count": 7,
       "error": null,
-      "matched": 1,
-      "dropped_out_of_area": 1
+      "matched": 3,
+      "dropped_out_of_area": 3
     },
     {
       "company": "Mux",
@@ -3100,7 +3100,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "matched": 0,
+      "matched": 1,
       "dropped_out_of_area": 0
     },
     {
@@ -3118,7 +3118,7 @@
       "ats": "greenhouse",
       "identifier": "octantbio",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null,
       "matched": 2,
       "dropped_out_of_area": 2
@@ -3158,10 +3158,10 @@
       "ats": "ashby",
       "identifier": "openai",
       "ok": true,
-      "count": 884,
+      "count": 886,
       "error": null,
-      "matched": 333,
-      "dropped_out_of_area": 305
+      "matched": 331,
+      "dropped_out_of_area": 304
     },
     {
       "company": "OpenEvidence",
@@ -3308,27 +3308,27 @@
       "ats": "greenhouse",
       "identifier": "pinterest",
       "ok": true,
-      "count": 145,
+      "count": 143,
       "error": null,
-      "matched": 64,
-      "dropped_out_of_area": 40
+      "matched": 62,
+      "dropped_out_of_area": 38
     },
     {
       "company": "Plaid",
       "ats": "ashby",
       "identifier": "plaid",
       "ok": true,
-      "count": 140,
+      "count": 142,
       "error": null,
-      "matched": 61,
-      "dropped_out_of_area": 61
+      "matched": 62,
+      "dropped_out_of_area": 62
     },
     {
       "company": "PlanetScale",
       "ats": "greenhouse",
       "identifier": "planetscale",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "error": null,
       "matched": 2,
       "dropped_out_of_area": 1
@@ -3348,7 +3348,7 @@
       "ats": "ashby",
       "identifier": "pomelo-care",
       "ok": true,
-      "count": 92,
+      "count": 93,
       "error": null,
       "matched": 12,
       "dropped_out_of_area": 0
@@ -3388,17 +3388,17 @@
       "ats": "greenhouse",
       "identifier": "proof",
       "ok": true,
-      "count": 123,
+      "count": 122,
       "error": null,
-      "matched": 4,
-      "dropped_out_of_area": 2
+      "matched": 1,
+      "dropped_out_of_area": 0
     },
     {
       "company": "Propel",
       "ats": "ashby",
       "identifier": "propel",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
       "matched": 3,
       "dropped_out_of_area": 0
@@ -3468,20 +3468,20 @@
       "ats": "ashby",
       "identifier": "raspberry",
       "ok": true,
-      "count": 14,
+      "count": 15,
       "error": null,
-      "matched": 9,
-      "dropped_out_of_area": 6
+      "matched": 10,
+      "dropped_out_of_area": 7
     },
     {
       "company": "Reddit",
       "ats": "greenhouse",
       "identifier": "reddit",
       "ok": true,
-      "count": 171,
+      "count": 175,
       "error": null,
-      "matched": 75,
-      "dropped_out_of_area": 34
+      "matched": 77,
+      "dropped_out_of_area": 37
     },
     {
       "company": "Reducto",
@@ -3508,7 +3508,7 @@
       "ats": "ashby",
       "identifier": "relay",
       "ok": true,
-      "count": 39,
+      "count": 40,
       "error": null,
       "matched": 8,
       "dropped_out_of_area": 8
@@ -3518,10 +3518,10 @@
       "ats": "ashby",
       "identifier": "replit",
       "ok": true,
-      "count": 38,
+      "count": 37,
       "error": null,
-      "matched": 7,
-      "dropped_out_of_area": 7
+      "matched": 6,
+      "dropped_out_of_area": 6
     },
     {
       "company": "Resend",
@@ -3568,30 +3568,30 @@
       "ats": "ashby",
       "identifier": "rillet",
       "ok": true,
-      "count": 43,
+      "count": 45,
       "error": null,
-      "matched": 19,
-      "dropped_out_of_area": 15
+      "matched": 20,
+      "dropped_out_of_area": 16
     },
     {
       "company": "Robinhood",
       "ats": "greenhouse",
       "identifier": "robinhood",
       "ok": true,
-      "count": 179,
+      "count": 177,
       "error": null,
-      "matched": 45,
-      "dropped_out_of_area": 44
+      "matched": 44,
+      "dropped_out_of_area": 43
     },
     {
       "company": "Roblox",
       "ats": "greenhouse",
       "identifier": "roblox",
       "ok": true,
-      "count": 259,
+      "count": 258,
       "error": null,
-      "matched": 41,
-      "dropped_out_of_area": 41
+      "matched": 39,
+      "dropped_out_of_area": 39
     },
     {
       "company": "ROME Therapeutics",
@@ -3638,10 +3638,10 @@
       "ats": "greenhouse",
       "identifier": "samsara",
       "ok": true,
-      "count": 298,
+      "count": 310,
       "error": null,
-      "matched": 146,
-      "dropped_out_of_area": 85
+      "matched": 148,
+      "dropped_out_of_area": 86
     },
     {
       "company": "Sandbox VR",
@@ -3658,7 +3658,7 @@
       "ats": "ashby",
       "identifier": "sardine",
       "ok": true,
-      "count": 39,
+      "count": 37,
       "error": null,
       "matched": 20,
       "dropped_out_of_area": 8
@@ -3668,7 +3668,7 @@
       "ats": "ashby",
       "identifier": "saronic",
       "ok": true,
-      "count": 324,
+      "count": 323,
       "error": null,
       "matched": 43,
       "dropped_out_of_area": 33
@@ -3778,10 +3778,10 @@
       "ats": "greenhouse",
       "identifier": "spacex",
       "ok": true,
-      "count": 3362,
+      "count": 3390,
       "error": null,
-      "matched": 335,
-      "dropped_out_of_area": 321
+      "matched": 321,
+      "dropped_out_of_area": 310
     },
     {
       "company": "Spade",
@@ -3818,7 +3818,7 @@
       "ats": "ashby",
       "identifier": "spoton",
       "ok": true,
-      "count": 66,
+      "count": 65,
       "error": null,
       "matched": 6,
       "dropped_out_of_area": 6
@@ -3868,7 +3868,7 @@
       "ats": "greenhouse",
       "identifier": "starburst",
       "ok": true,
-      "count": 34,
+      "count": 35,
       "error": null,
       "matched": 12,
       "dropped_out_of_area": 12
@@ -3878,10 +3878,10 @@
       "ats": "greenhouse",
       "identifier": "stripe",
       "ok": true,
-      "count": 751,
+      "count": 742,
       "error": null,
-      "matched": 361,
-      "dropped_out_of_area": 304
+      "matched": 354,
+      "dropped_out_of_area": 300
     },
     {
       "company": "Substack",
@@ -3958,9 +3958,9 @@
       "ats": "greenhouse",
       "identifier": "tanium",
       "ok": true,
-      "count": 65,
+      "count": 68,
       "error": null,
-      "matched": 25,
+      "matched": 26,
       "dropped_out_of_area": 12
     },
     {
@@ -3968,10 +3968,10 @@
       "ats": "ashby",
       "identifier": "temporal",
       "ok": true,
-      "count": 96,
+      "count": 98,
       "error": null,
-      "matched": 45,
-      "dropped_out_of_area": 25
+      "matched": 46,
+      "dropped_out_of_area": 26
     },
     {
       "company": "Tessera Labs",
@@ -4078,10 +4078,10 @@
       "ats": "ashby",
       "identifier": "tutor-intelligence",
       "ok": true,
-      "count": 78,
+      "count": 76,
       "error": null,
-      "matched": 22,
-      "dropped_out_of_area": 22
+      "matched": 20,
+      "dropped_out_of_area": 20
     },
     {
       "company": "TypeSafe AI",
@@ -4178,10 +4178,10 @@
       "ats": "ashby",
       "identifier": "vals-ai",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "error": null,
-      "matched": 1,
-      "dropped_out_of_area": 1
+      "matched": 2,
+      "dropped_out_of_area": 2
     },
     {
       "company": "Vantage",
@@ -4268,10 +4268,10 @@
       "ats": "greenhouse",
       "identifier": "waymo",
       "ok": true,
-      "count": 333,
+      "count": 330,
       "error": null,
-      "matched": 75,
-      "dropped_out_of_area": 74
+      "matched": 76,
+      "dropped_out_of_area": 75
     },
     {
       "company": "Westmag",
@@ -4288,7 +4288,7 @@
       "ats": "greenhouse",
       "identifier": "wingspan",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null,
       "matched": 0,
       "dropped_out_of_area": 0
@@ -4318,10 +4318,10 @@
       "ats": "greenhouse",
       "identifier": "workboard",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
-      "matched": 1,
-      "dropped_out_of_area": 1
+      "matched": 0,
+      "dropped_out_of_area": 0
     },
     {
       "company": "Wrapbook",
@@ -4338,7 +4338,7 @@
       "ats": "ashby",
       "identifier": "xdof",
       "ok": true,
-      "count": 31,
+      "count": 33,
       "error": null,
       "matched": 5,
       "dropped_out_of_area": 5
@@ -4348,10 +4348,10 @@
       "ats": "greenhouse",
       "identifier": "yubico",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "error": null,
-      "matched": 8,
-      "dropped_out_of_area": 5
+      "matched": 7,
+      "dropped_out_of_area": 4
     },
     {
       "company": "Yuno",
@@ -4378,10 +4378,10 @@
       "ats": "greenhouse",
       "identifier": "flyzipline",
       "ok": true,
-      "count": 299,
+      "count": 293,
       "error": null,
-      "matched": 29,
-      "dropped_out_of_area": 27
+      "matched": 27,
+      "dropped_out_of_area": 25
     },
     {
       "company": "Zuma",
@@ -4406,8 +4406,13 @@
   ],
   "any_failures": true,
   "drop_out_of_area": true,
-  "dropped_out_of_area": 6151,
+  "dropped_out_of_area": 6087,
   "ambiguous_locations": [
+    {
+      "company": "Chainguard",
+      "title": "Enterprise Business Development Representative, West",
+      "location": "Washington - Remote"
+    },
     {
       "company": "Elastic",
       "title": "Emerging Enterprise Account Executive, West",
@@ -4609,14 +4614,6 @@
         "since": "2026-11-22",
         "new": false,
         "had_jobs": false
-      },
-      {
-        "company": "Wingspan",
-        "ats": "greenhouse",
-        "identifier": "wingspan",
-        "since": "2026-11-25",
-        "new": false,
-        "had_jobs": true
       }
     ],
     "failing": [
@@ -4627,6 +4624,22 @@
         "since": "2026-12-04",
         "new": false,
         "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true"
+      },
+      {
+        "company": "Cribl",
+        "ats": "greenhouse",
+        "identifier": "cribl",
+        "since": "2026-12-08",
+        "new": true,
+        "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true"
+      },
+      {
+        "company": "Amca",
+        "ats": "greenhouse",
+        "identifier": "amca",
+        "since": "2026-12-08",
+        "new": true,
+        "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/amca/jobs?content=true"
       },
       {
         "company": "Espresso (Translucence Research Inc)",
@@ -4648,17 +4661,17 @@
   },
   "last_run_by_ats": {
     "workday": "2026-11-22T21:19:49.452177+00:00",
-    "rippling": "2026-12-06T19:13:47.171749+00:00",
-    "greenhouse": "2026-12-06T19:13:47.171749+00:00",
-    "lever": "2026-12-06T19:13:47.171749+00:00",
-    "ashby": "2026-12-06T19:13:47.171749+00:00"
+    "rippling": "2026-12-08T00:31:17.723398+00:00",
+    "greenhouse": "2026-12-08T00:31:17.723398+00:00",
+    "lever": "2026-12-08T00:31:17.723398+00:00",
+    "ashby": "2026-12-08T00:31:17.723398+00:00"
   },
   "local_only_ats": [
     "workday"
   ],
-  "generated_at": "2026-12-06T19:13:47.559098+00:00",
-  "prior_job_count": 2694,
-  "fresh_job_count": 1601,
-  "total_job_count": 2695,
+  "generated_at": "2026-12-08T00:31:18.293017+00:00",
+  "prior_job_count": 2695,
+  "fresh_job_count": 1570,
+  "total_job_count": 2672,
   "shrink_blocked": false
 }
