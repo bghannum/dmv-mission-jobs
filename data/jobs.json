@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:06:06.320657+00:00",
+  "generated_at": "2026-12-16T20:20:36.038569+00:00",
   "jobs": [
     {
       "id": "ashby:1password:d91e63b2-abb3-4722-a1ec-280e81604b0b",
@@ -3134,6 +3134,40 @@
       "snippet": "anduril industries is a defense technology company with a mission to transform u.s. and allied military capabilities with advanced technology. by bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry,…"
     },
     {
+      "id": "greenhouse:andurilindustries:5277788007",
+      "title": "2027 New Grad Product Manager",
+      "company": "Anduril",
+      "industries": [
+        "deftech",
+        "ai",
+        "american-dynamism",
+        "saas"
+      ],
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "product"
+      ],
+      "roles": [
+        "product_manager"
+      ],
+      "level": "manager",
+      "location": "Costa Mesa, California, United States; Washington, District of Columbia, United States",
+      "remote": false,
+      "workplace_type": null,
+      "location_type": "dmv_onsite",
+      "tags": [
+        "public_sector"
+      ],
+      "department": "Connected Warfare : Mission Command Engineering : Mission Software Engineering",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T13:55:19-05:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "anduril industries is a defense technology company with a mission to transform u.s. and allied military capabilities with advanced technology. by bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry,…"
+    },
+    {
       "id": "greenhouse:andurilindustries:5268864007",
       "title": "2027 Technical Program Manager Intern",
       "company": "Anduril",
@@ -4391,41 +4425,6 @@
       "snippet": "anduril industries is a defense technology company with a mission to transform u.s. and allied military capabilities with advanced technology. by bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry,…"
     },
     {
-      "id": "greenhouse:andurilindustries:5174516007",
-      "title": "Senior Technical Program Manager, Space Battle Management",
-      "company": "Anduril",
-      "industries": [
-        "deftech",
-        "ai",
-        "american-dynamism",
-        "saas"
-      ],
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5174516007?gh_jid=5174516007",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "program"
-      ],
-      "roles": [
-        "technical_program_manager"
-      ],
-      "level": "manager",
-      "location": "Chantilly, Virginia, United States",
-      "remote": false,
-      "workplace_type": null,
-      "location_type": "dmv_onsite",
-      "tags": [
-        "clearance",
-        "public_sector"
-      ],
-      "department": "AFS : Space Ground Engineering",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-11T17:32:28-05:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "anduril industries is a defense technology company with a mission to transform u.s. and allied military capabilities with advanced technology. by bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry,…"
-    },
-    {
       "id": "greenhouse:andurilindustries:5211453007",
       "title": "Senior Technical Program Manager, Space Battle Management",
       "company": "Anduril",
@@ -4445,6 +4444,41 @@
       ],
       "level": "manager",
       "location": "Washington, District of Columbia, United States",
+      "remote": false,
+      "workplace_type": null,
+      "location_type": "dmv_onsite",
+      "tags": [
+        "clearance",
+        "public_sector"
+      ],
+      "department": "AFS : Space Ground Engineering",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-11T17:32:28-05:00",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-16",
+      "snippet": "anduril industries is a defense technology company with a mission to transform u.s. and allied military capabilities with advanced technology. by bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry,…"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5174516007",
+      "title": "Senior Technical Program Manager, Space Battle Management",
+      "company": "Anduril",
+      "industries": [
+        "deftech",
+        "ai",
+        "american-dynamism",
+        "saas"
+      ],
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5174516007?gh_jid=5174516007",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "program"
+      ],
+      "roles": [
+        "technical_program_manager"
+      ],
+      "level": "manager",
+      "location": "Chantilly, Virginia, United States",
       "remote": false,
       "workplace_type": null,
       "location_type": "dmv_onsite",
@@ -4736,6 +4770,41 @@
       "compensation": null,
       "posted_at": "2026-12-11T17:32:28-05:00",
       "first_seen": "2026-11-21",
+      "last_seen": "2026-12-16",
+      "snippet": "anduril industries is a defense technology company with a mission to transform u.s. and allied military capabilities with advanced technology. by bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry,…"
+    },
+    {
+      "id": "greenhouse:andurilindustries:5319306007",
+      "title": "Technical Program Manager, Commercial Counter-UAS Compliance",
+      "company": "Anduril",
+      "industries": [
+        "deftech",
+        "ai",
+        "american-dynamism",
+        "saas"
+      ],
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5319306007?gh_jid=5319306007",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "program"
+      ],
+      "roles": [
+        "technical_program_manager"
+      ],
+      "level": "manager",
+      "location": "Irvine, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+      "remote": false,
+      "workplace_type": null,
+      "location_type": "dmv_onsite",
+      "tags": [
+        "clearance",
+        "public_sector"
+      ],
+      "department": "AFS : Air Defense Engineering ",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T10:06:39-05:00",
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "anduril industries is a defense technology company with a mission to transform u.s. and allied military capabilities with advanced technology. by bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry,…"
     },
@@ -11767,35 +11836,6 @@
       "compensation": null,
       "posted_at": "2026-12-04T16:42:47-05:00",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-16",
-      "snippet": "about us: branch is on a mission to empower workers with financial freedom. we do this by helping companies accelerate payments and providing working americans with accessible, free financial services. we’re committed to building and delivering more inclusive, transparent, and…"
-    },
-    {
-      "id": "greenhouse:branch:8220887003",
-      "title": "Technical Writer",
-      "company": "Branch.co",
-      "industries": [
-        "fintech"
-      ],
-      "url": "https://job-boards.greenhouse.io/branch/jobs/8220887003",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "engineering"
-      ],
-      "roles": [
-        "tech_writer"
-      ],
-      "level": "mid",
-      "location": "Remote, US",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Engineering",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-01T09:18:11-05:00",
-      "first_seen": "2026-12-02",
       "last_seen": "2026-12-16",
       "snippet": "about us: branch is on a mission to empower workers with financial freedom. we do this by helping companies accelerate payments and providing working americans with accessible, free financial services. we’re committed to building and delivering more inclusive, transparent, and…"
     },
@@ -25401,7 +25441,7 @@
     },
     {
       "id": "greenhouse:censys:8756637002",
-      "title": "Channel Account Manager, East",
+      "title": "Channel Account Manager, North East",
       "company": "Censys",
       "industries": [
         "cybersecurity"
@@ -25423,7 +25463,7 @@
       "department": "Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-09-03T11:05:32-04:00",
+      "posted_at": "2026-12-16T09:44:06-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "join the team turning internet intelligence into real-world security outcomes. built on the world’s most comprehensive and accurate map of the internet , the censys platform delivers real-time visibility and actionable intelligence needed to accelerate triage, investigate…"
@@ -25452,7 +25492,7 @@
       "department": "Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-11-25T15:07:17-05:00",
+      "posted_at": "2026-12-16T08:59:48-05:00",
       "first_seen": "2026-11-25",
       "last_seen": "2026-12-16",
       "snippet": "join the team turning internet intelligence into real-world security outcomes. built on the world’s most comprehensive and accurate map of the internet , the censys platform delivers real-time visibility and actionable intelligence needed to accelerate triage, investigate…"
@@ -25548,7 +25588,7 @@
     },
     {
       "id": "greenhouse:censys:8983324002",
-      "title": "Senior Staff Frontend Design Engineer",
+      "title": "Senior Staff Frontend Engineer",
       "company": "Censys",
       "industries": [
         "cybersecurity"
@@ -25570,7 +25610,7 @@
       "department": "Engineering",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:11:44-05:00",
+      "posted_at": "2026-12-16T09:12:08-05:00",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-16",
       "snippet": "join the team turning internet intelligence into real-world security outcomes. built on the world’s most comprehensive and accurate map of the internet , the censys platform delivers real-time visibility and actionable intelligence needed to accelerate triage, investigate…"
@@ -30436,7 +30476,7 @@
       "department": "Legal",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-15T18:59:17-05:00",
+      "posted_at": "2026-12-16T14:18:45-05:00",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "gaq426r79 about the team the mission of databricks legal is to apply legal resources and expertise to help databricks achieve its growth and strategic objectives, while thoughtfully protecting databricks with a reasonable balance of risk versus opportunity. what we look for…"
@@ -31172,36 +31212,6 @@
       "snippet": "slsq128r30 while candidates in the listed location(s) are encouraged for this role, candidates in other locations may be considered. candidates in the listed location(s) are encouraged for this role remote - washington (seattle is ideal) as a strategic enterprise account…"
     },
     {
-      "id": "greenhouse:databricks:8902939002",
-      "title": "Strategic Enterprise Account Executive - Financial Services",
-      "company": "Databricks",
-      "industries": [
-        "ai",
-        "saas"
-      ],
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8902939002",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "gtm"
-      ],
-      "roles": [
-        "sales"
-      ],
-      "level": "mid",
-      "location": "Remote - Virginia; Remote - Washington D.C.",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Enterprise Sales",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-15T20:03:47-05:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "slsq427r1034 as a strategic enterprise account executive at databricks, you are a seasoned sales professional with experience selling to financial services accounts. you know how to sell innovation and change through customer vision expansion and can guide deals forward to…"
-    },
-    {
       "id": "greenhouse:databricks:8920452002",
       "title": "Strategic Enterprise Account Executive - Financial Services",
       "company": "Databricks",
@@ -31230,6 +31240,36 @@
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "slsq427r1142 as an enterprise account executive at databricks, you are a seasoned sales professional with experience selling to financial services accounts. you know how to sell innovation and change through customer vision expansion and can guide deals forward to compress…"
+    },
+    {
+      "id": "greenhouse:databricks:8902939002",
+      "title": "Strategic Enterprise Account Executive - Financial Services",
+      "company": "Databricks",
+      "industries": [
+        "ai",
+        "saas"
+      ],
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8902939002",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "gtm"
+      ],
+      "roles": [
+        "sales"
+      ],
+      "level": "mid",
+      "location": "Remote - Virginia; Remote - Washington D.C.",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "Enterprise Sales",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-15T20:03:47-05:00",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-16",
+      "snippet": "slsq427r1034 as a strategic enterprise account executive at databricks, you are a seasoned sales professional with experience selling to financial services accounts. you know how to sell innovation and change through customer vision expansion and can guide deals forward to…"
     },
     {
       "id": "greenhouse:databricks:8958602002",
@@ -31289,7 +31329,7 @@
       "department": "Channels & Alliances",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T15:18:54-05:00",
+      "posted_at": "2026-12-16T11:02:06-05:00",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
       "snippet": "as a senior partner sales manager (psm) for distributors, you will own datadog's day-to-day relationships with carahsoft and vertosoft, its public sector distribution partners and the foundation of how datadog transacts with federal, state, local, and education customers. you…"
@@ -31320,7 +31360,7 @@
       "department": "Channels & Alliances",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T15:18:54-05:00",
+      "posted_at": "2026-12-16T11:02:06-05:00",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
       "snippet": "as a senior partner sales manager (psm) for resellers, you will own datadog's relationships with a portfolio of federal resellers and value-added resellers serving federal civilian and defense customers. you will turn those relationships into repeatable, partner-sourced and…"
@@ -31349,39 +31389,10 @@
       "department": "Enterprise Sales Engineering",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T15:18:54-05:00",
+      "posted_at": "2026-12-16T11:02:06-05:00",
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-16",
       "snippet": "as a senior federal enterprise sales engineer, you'll be a trusted technical advisor to federal customers and sales. you'll help agencies connect mission priorities, modernization programs, and operational risks to technical solutions. you'll lead complex evaluations in…"
-    },
-    {
-      "id": "greenhouse:datadog:7057036",
-      "title": "Strategic Account Executive",
-      "company": "Datadog",
-      "industries": [
-        "saas"
-      ],
-      "url": "https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "gtm"
-      ],
-      "roles": [
-        "sales"
-      ],
-      "level": "mid",
-      "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Enterprise Sales",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-11T15:18:54-05:00",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-16",
-      "snippet": "our strategic account executives target and close new business with datadog’s largest, most strategic customers and prospects. in this role you’ll be focused on uncovering the pain points organizations face as they operate in or migrate to a cloud environment at scale as well as…"
     },
     {
       "id": "greenhouse:datadog:7131495",
@@ -31407,7 +31418,36 @@
       "department": "Enterprise Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T15:18:54-05:00",
+      "posted_at": "2026-12-16T11:02:06-05:00",
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-12-16",
+      "snippet": "our strategic account executives target and close new business with datadog’s largest, most strategic customers and prospects. in this role you’ll be focused on uncovering the pain points organizations face as they operate in or migrate to a cloud environment at scale as well as…"
+    },
+    {
+      "id": "greenhouse:datadog:7057036",
+      "title": "Strategic Account Executive",
+      "company": "Datadog",
+      "industries": [
+        "saas"
+      ],
+      "url": "https://careers.datadoghq.com/detail/7057036/?gh_jid=7057036",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "gtm"
+      ],
+      "roles": [
+        "sales"
+      ],
+      "level": "mid",
+      "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "Enterprise Sales",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T11:02:06-05:00",
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-16",
       "snippet": "our strategic account executives target and close new business with datadog’s largest, most strategic customers and prospects. in this role you’ll be focused on uncovering the pain points organizations face as they operate in or migrate to a cloud environment at scale as well as…"
@@ -31438,7 +31478,7 @@
       "department": "Enterprise Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T15:18:54-05:00",
+      "posted_at": "2026-12-16T11:02:06-05:00",
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-16",
       "snippet": "our federal sales team works with a best-of-breed product that solves real problems for our customers. sellers follow a well-defined methodology that helps them identify the customer’s unique needs and clearly convey the value of the datadog product. whether you’re looking to…"
@@ -32741,37 +32781,6 @@
       "snippet": "about elevenlabs elevenlabs is an ai research and product company transforming how we interact with technology. we launched in january 2023 with the first human-like ai voice model. today, we serve millions of users and thousands of businesses - from fast-growing startups to…"
     },
     {
-      "id": "ashby:elevenlabs:6de4d812-1c2e-4e3e-942a-54d20e5f6cc6",
-      "title": "Account Executive - Enterprise - Media and Entertainment",
-      "company": "ElevenLabs",
-      "industries": [
-        "ai",
-        "consumer",
-        "saas"
-      ],
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/6de4d812-1c2e-4e3e-942a-54d20e5f6cc6/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "gtm"
-      ],
-      "roles": [
-        "sales"
-      ],
-      "level": "mid",
-      "location": "United States",
-      "remote": true,
-      "workplace_type": "remote",
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Revenue",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-01T00:17:39.516+00:00",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-16",
-      "snippet": "about elevenlabs elevenlabs is an ai research and product company transforming how we interact with technology. we launched in january 2023 with the first human-like ai voice model. today, we serve millions of users and thousands of businesses - from fast-growing startups to…"
-    },
-    {
       "id": "ashby:elevenlabs:7758cdc5-b5c9-4a5c-8c80-11678f7cba9d",
       "title": "Deployment Strategist, Public Sector (Federal & SLED) - North America",
       "company": "ElevenLabs",
@@ -32926,38 +32935,6 @@
       "compensation": null,
       "posted_at": "2026-10-07T19:11:45.370+00:00",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "about elevenlabs elevenlabs is an ai research and product company transforming how we interact with technology. we launched in january 2023 with the first human-like ai voice model. today, we serve millions of users and thousands of businesses - from fast-growing startups to…"
-    },
-    {
-      "id": "ashby:elevenlabs:5f83c6ff-bc79-4199-ba59-6abab6d69567",
-      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-      "company": "ElevenLabs",
-      "industries": [
-        "ai",
-        "consumer",
-        "saas"
-      ],
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/5f83c6ff-bc79-4199-ba59-6abab6d69567/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "engineering"
-      ],
-      "roles": [
-        "full_stack",
-        "frontend"
-      ],
-      "level": "mid",
-      "location": "United Kingdom; Dublin; Hungary; Bulgaria; Switzerland; Denmark; Sweden; Zurich; Stockholm; London; Czechia; UAE; Berlin",
-      "remote": true,
-      "workplace_type": "remote",
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Engineering & Product",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-14T21:21:29.973+00:00",
-      "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
       "snippet": "about elevenlabs elevenlabs is an ai research and product company transforming how we interact with technology. we launched in january 2023 with the first human-like ai voice model. today, we serve millions of users and thousands of businesses - from fast-growing startups to…"
     },
@@ -33895,7 +33872,7 @@
       "department": "Product Department",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-08T18:45:54-05:00",
+      "posted_at": "2026-12-16T03:00:45-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "from fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. with fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. we’re proud…"
@@ -34054,6 +34031,38 @@
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "about this opportunity: do you have what it takes to be a freenomer? a “freenomer” is a determined, mission-driven, results-oriented employee fueled by the opportunity to change the landscape of cancer and make a positive impact on patients’ lives. freenomers bring their diverse…"
+    },
+    {
+      "id": "greenhouse:freenome:8969197002",
+      "title": "Staff Product Manager, Freenome Digital Health",
+      "company": "Freenome",
+      "industries": [
+        "ai",
+        "healthtech"
+      ],
+      "url": "https://job-boards.greenhouse.io/freenome/jobs/8969197002",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "product"
+      ],
+      "roles": [
+        "product_manager"
+      ],
+      "level": "manager",
+      "location": "Remote",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [
+        "clearance"
+      ],
+      "department": "Product Management",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T14:24:14-05:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "about this opportunity: at freenome, we are seeking a staff product manager, freenome digital health to help grow the freenome product team. the ideal candidate is experienced in digital health solutions that streamline clinical workflows and engage patients in their care.. this…"
     },
     {
       "id": "greenhouse:freenome:8398780002",
@@ -37777,6 +37786,35 @@
       "snippet": "what you’ll be part of garner is on a mission to transform the u.s. healthcare system — and we’re the only proven player doing exactly that. we partner with employers to redesign how healthcare works: applying 550+ proprietary clinical metrics across 80+ specialties to a dataset…"
     },
     {
+      "id": "greenhouse:garnerhealth:6295944004",
+      "title": "Client Success Executive, Jumbo Market  – Central/Midwest",
+      "company": "Garner Health",
+      "industries": [
+        "healthtech"
+      ],
+      "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6295944004",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "customer"
+      ],
+      "roles": [
+        "customer_success"
+      ],
+      "level": "mid",
+      "location": "Remote",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "Client Success",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T14:19:26-05:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "what you’ll be part of garner is on a mission to transform the u.s. healthcare system — and we’re the only proven player doing exactly that. we partner with employers to redesign how healthcare works: applying 550+ proprietary clinical metrics across 80+ specialties to a dataset…"
+    },
+    {
       "id": "greenhouse:garnerhealth:6291536004",
       "title": "Enterprise Business Development Representative",
       "company": "Garner Health",
@@ -38771,37 +38809,6 @@
       "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
     },
     {
-      "id": "greenhouse:gitlab:8962940002",
-      "title": "SMB Account Executive, Growth",
-      "company": "GitLab",
-      "industries": [
-        "saas"
-      ],
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962940002",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "gtm",
-        "growth"
-      ],
-      "roles": [
-        "sales",
-        "growth"
-      ],
-      "level": "mid",
-      "location": "Remote, Canada; Remote, United States",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Global Digital - AMER",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-04T10:11:42-05:00",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-16",
-      "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
-    },
-    {
       "id": "greenhouse:gitlab:8556658002",
       "title": "Senior Applied AI Engineer, Enterprise AI",
       "company": "GitLab",
@@ -39034,64 +39041,6 @@
       "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
     },
     {
-      "id": "greenhouse:gitlab:8977490002",
-      "title": "Senior Solutions Architect (Japan)",
-      "company": "GitLab",
-      "industries": [
-        "saas"
-      ],
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977490002",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "architecture"
-      ],
-      "roles": [
-        "solutions_architect"
-      ],
-      "level": "senior",
-      "location": "Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "SA",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-15T01:46:06-05:00",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
-    },
-    {
-      "id": "greenhouse:gitlab:8980159002",
-      "title": "Senior Solutions Architect (South Korea)",
-      "company": "GitLab",
-      "industries": [
-        "saas"
-      ],
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "architecture"
-      ],
-      "roles": [
-        "solutions_architect"
-      ],
-      "level": "senior",
-      "location": "Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "SA",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-13T19:50:38-05:00",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
-      "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
-    },
-    {
       "id": "greenhouse:gitlab:8906915002",
       "title": "Senior Solutions Architect - East Enterprise team",
       "company": "GitLab",
@@ -39179,31 +39128,31 @@
       "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
     },
     {
-      "id": "greenhouse:gitlab:8773546002",
-      "title": "Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)",
+      "id": "greenhouse:gitlab:8987667002",
+      "title": "Senior UX Designer, Marketing",
       "company": "GitLab",
       "industries": [
         "saas"
       ],
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8773546002",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
       "source_ats": "greenhouse",
       "umbrellas": [
-        "engineering"
+        "design"
       ],
       "roles": [
-        "devops"
+        "product_designer"
       ],
-      "level": "staff",
-      "location": "Remote",
+      "level": "senior",
+      "location": "Remote, Canada; Remote, United States",
       "remote": true,
       "workplace_type": null,
       "location_type": "remote_us",
       "tags": [],
-      "department": "Platforms Engineering",
+      "department": "Digital Experience",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-08T11:58:52-05:00",
-      "first_seen": "2026-11-22",
+      "posted_at": "2026-12-16T11:51:56-05:00",
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
     },
@@ -39262,35 +39211,6 @@
       "compensation": null,
       "posted_at": "2026-12-02T14:47:51-05:00",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-16",
-      "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
-    },
-    {
-      "id": "greenhouse:gitlab:8977518002",
-      "title": "Solutions Architect (Singapore)",
-      "company": "GitLab",
-      "industries": [
-        "saas"
-      ],
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "architecture"
-      ],
-      "roles": [
-        "solutions_architect"
-      ],
-      "level": "mid",
-      "location": "Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "SA",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-09T20:42:45-05:00",
-      "first_seen": "2026-12-11",
       "last_seen": "2026-12-16",
       "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
     },
@@ -39416,35 +39336,6 @@
       "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
     },
     {
-      "id": "greenhouse:gitlab:8976711002",
-      "title": "Staff Forward Deployed Engineer",
-      "company": "GitLab",
-      "industries": [
-        "saas"
-      ],
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "architecture"
-      ],
-      "roles": [
-        "solutions_architect"
-      ],
-      "level": "staff",
-      "location": "Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Solutions Architecture - PubSec",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-15T17:39:37-05:00",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
-    },
-    {
       "id": "greenhouse:gitlab:8982284002",
       "title": "Staff Product Manager, AI Custom Models",
       "company": "GitLab",
@@ -39501,6 +39392,38 @@
       "compensation": null,
       "posted_at": "2026-11-23T11:19:34-05:00",
       "first_seen": "2026-11-22",
+      "last_seen": "2026-12-16",
+      "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
+    },
+    {
+      "id": "greenhouse:gitlab:8976711002",
+      "title": "Staff Solutions Architect AI Subject Matter Expert - Public Sector",
+      "company": "GitLab",
+      "industries": [
+        "saas"
+      ],
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "architecture"
+      ],
+      "roles": [
+        "solutions_architect"
+      ],
+      "level": "staff",
+      "location": "Remote, United States",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [
+        "clearance",
+        "public_sector"
+      ],
+      "department": "Solutions Architecture - PubSec",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T14:32:22-05:00",
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "gitlab is the intelligent orchestration platform for devsecops. gitlab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. more than 50 million registered users and…"
     },
@@ -42306,37 +42229,6 @@
       "snippet": "hackerone is a global leader in continuous threat exposure management (ctem) and the only solution provider that pairs the simultaneous trust of the fortune 500 and the world's largest community of security researchers to secure the ai-native enterprise. the h1 platform unites…"
     },
     {
-      "id": "ashby:hackerone:4057d0a2-5574-4ba4-b955-9b2c215b67aa",
-      "title": "Strategic Enterprise Customer Success Manager",
-      "company": "HackerOne",
-      "industries": [
-        "cybersecurity"
-      ],
-      "url": "https://jobs.ashbyhq.com/hackerone/4057d0a2-5574-4ba4-b955-9b2c215b67aa/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "customer"
-      ],
-      "roles": [
-        "customer_success"
-      ],
-      "level": "manager",
-      "location": "Boston; Washington DC; Austin",
-      "remote": true,
-      "workplace_type": "remote",
-      "location_type": "remote_us",
-      "tags": [
-        "public_sector"
-      ],
-      "department": "Revenue",
-      "description_available": true,
-      "compensation": "$141K – $173K • Offers Equity • Offers Commission",
-      "posted_at": "2026-12-03T15:04:20.482+00:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "hackerone is a global leader in continuous threat exposure management (ctem) and the only solution provider that pairs the simultaneous trust of the fortune 500 and the world's largest community of security researchers to secure the ai-native enterprise. the h1 platform unites…"
-    },
-    {
       "id": "ashby:hackerone:415f22a4-86c9-4fe3-9363-42ad1a481aa6",
       "title": "Technical Account Manager",
       "company": "HackerOne",
@@ -43673,38 +43565,6 @@
       "snippet": "get to know us horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. our flagship product, the nodezerotm platform, delivers…"
     },
     {
-      "id": "ashby:horizon3ai:83aaaa6e-04dd-400f-8e12-9214712541be",
-      "title": "Enterprise Account Executive, Colorado",
-      "company": "Horizon3.ai",
-      "industries": [
-        "cybersecurity",
-        "deftech"
-      ],
-      "url": "https://jobs.ashbyhq.com/horizon3ai/83aaaa6e-04dd-400f-8e12-9214712541be/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "gtm"
-      ],
-      "roles": [
-        "sales"
-      ],
-      "level": "mid",
-      "location": "US, Remote",
-      "remote": true,
-      "workplace_type": "remote",
-      "location_type": "remote_us",
-      "tags": [
-        "public_sector"
-      ],
-      "department": "Sales",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-10-23T19:55:20.394+00:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "get to know us horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. our flagship product, the nodezerotm platform, delivers…"
-    },
-    {
       "id": "ashby:horizon3ai:5d3e58a5-04f4-4f8c-9d91-58c10e7faea4",
       "title": "Enterprise Account Executive, Eastern Pennsylvania",
       "company": "Horizon3.ai",
@@ -44320,38 +44180,6 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-16",
       "snippet": "get to know us horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. our flagship product, the nodezerotm platform, delivers…"
-    },
-    {
-      "id": "ashby:horizon3ai:b0e878ac-b0c3-45f6-8092-7babee6d40d4",
-      "title": "Senior Account Executive, MSSP, Southwest",
-      "company": "Horizon3.ai",
-      "industries": [
-        "cybersecurity",
-        "deftech"
-      ],
-      "url": "https://jobs.ashbyhq.com/horizon3ai/b0e878ac-b0c3-45f6-8092-7babee6d40d4/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "gtm"
-      ],
-      "roles": [
-        "sales"
-      ],
-      "level": "senior",
-      "location": "US, Remote",
-      "remote": false,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [
-        "public_sector"
-      ],
-      "department": "Sales",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-11-09T23:44:03.577+00:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "get to know us horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find, fix and verify exploitable attack vectors before criminals exploit them. our flagship product, the nodezerotm platform, delivers…"
     },
     {
       "id": "ashby:horizon3ai:399e80e5-4012-4a6f-83e0-c760ce6c6de2",
@@ -51782,7 +51610,7 @@
         "clearance",
         "public_sector"
       ],
-      "department": "Software Engineer",
+      "department": "Infrastructure",
       "description_available": true,
       "compensation": "$200K – $300K • Offers Equity • Plus equity and benefits",
       "posted_at": "2026-06-23T09:55:13.980+00:00",
@@ -52481,6 +52309,35 @@
       "snippet": "as a site reliability engineer at material security, you'll own the reliability of the infrastructure every product team builds on, including gcp, kubernetes, and postgres across hundreds of gcp projects. this is a software engineering role, where you’ll be building systems and…"
     },
     {
+      "id": "ashby:materialsecurity:00830697-818f-48f1-89d3-841a3c216f7a",
+      "title": "Sr Scaled Customer Success Manager",
+      "company": "Material Security",
+      "industries": [
+        "cybersecurity"
+      ],
+      "url": "https://jobs.ashbyhq.com/materialsecurity/00830697-818f-48f1-89d3-841a3c216f7a/application",
+      "source_ats": "ashby",
+      "umbrellas": [
+        "customer"
+      ],
+      "roles": [
+        "customer_success"
+      ],
+      "level": "manager",
+      "location": "United States; Remote",
+      "remote": false,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "Customer Success",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T19:08:33.755+00:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "material security is looking for a senior scaled customer success manager (sr. scaled csm) to build lasting relationships with our smb and mid-market customers. in this role, you will serve as the primary point of contact for our customers with responsibilities fully own your…"
+    },
+    {
       "id": "ashby:materialsecurity:19ad06ba-1da9-4b3b-bdef-7b970e00f719",
       "title": "Sr. Technical Customer Success Manager",
       "company": "Material Security",
@@ -52707,14 +52564,14 @@
       "department": "Product Management",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-15T14:12:55-05:00",
+      "posted_at": "2026-12-16T14:47:58-05:00",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-16",
       "snippet": "maven clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. through maven enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs…"
     },
     {
       "id": "greenhouse:mavenclinic:8974297002",
-      "title": "Senior Revenue Operations Analyst",
+      "title": "Senior Revenue Strategy & Operations Associate",
       "company": "Maven Clinic",
       "industries": [
         "healthtech"
@@ -52725,7 +52582,7 @@
         "growth"
       ],
       "roles": [
-        "growth"
+        "strategy_ops"
       ],
       "level": "senior",
       "location": "New York, NY; Remote, US (Hub cities)",
@@ -52736,7 +52593,7 @@
       "department": "Finance",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-09T14:23:59-05:00",
+      "posted_at": "2026-12-16T11:38:15-05:00",
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-16",
       "snippet": "maven clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. through maven enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs…"
@@ -55778,35 +55635,6 @@
       "snippet": "secure every identity, from ai to human identity is the key to unlocking the potential of ai. okta secures ai by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. this work requires a relentless drive to solve complex…"
     },
     {
-      "id": "greenhouse:okta:8160475",
-      "title": "Manager, Site Reliability Engineering (Auth0)",
-      "company": "Okta",
-      "industries": [
-        "cybersecurity"
-      ],
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8160475",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "engineering"
-      ],
-      "roles": [
-        "devops"
-      ],
-      "level": "manager",
-      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States",
-      "remote": false,
-      "workplace_type": null,
-      "location_type": "dmv_onsite",
-      "tags": [],
-      "department": "Tech Ops",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-11T12:37:26-05:00",
-      "first_seen": "2026-10-14",
-      "last_seen": "2026-12-16",
-      "snippet": "secure every identity, from ai to human identity is the key to unlocking the potential of ai. okta secures ai by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. this work requires a relentless drive to solve complex…"
-    },
-    {
       "id": "greenhouse:okta:8284216",
       "title": "Nonprofit GTM Strategy Manager",
       "company": "Okta",
@@ -56219,37 +56047,6 @@
       "snippet": "secure every identity, from ai to human identity is the key to unlocking the potential of ai. okta secures ai by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. this work requires a relentless drive to solve complex…"
     },
     {
-      "id": "greenhouse:okta:8458121",
-      "title": "Staff Site Reliability Engineer",
-      "company": "Okta",
-      "industries": [
-        "cybersecurity"
-      ],
-      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "engineering"
-      ],
-      "roles": [
-        "devops"
-      ],
-      "level": "staff",
-      "location": "Maryland Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [
-        "clearance"
-      ],
-      "department": "Tech Ops",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-11T12:37:26-05:00",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "snippet": "secure every identity, from ai to human identity is the key to unlocking the potential of ai. okta secures ai by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. this work requires a relentless drive to solve complex…"
-    },
-    {
       "id": "greenhouse:okta:8464418",
       "title": "Staff Site Reliability Engineer",
       "company": "Okta",
@@ -56269,6 +56066,37 @@
       "remote": false,
       "workplace_type": null,
       "location_type": "dmv_onsite",
+      "tags": [
+        "clearance"
+      ],
+      "department": "Tech Ops",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-11T12:37:26-05:00",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-16",
+      "snippet": "secure every identity, from ai to human identity is the key to unlocking the potential of ai. okta secures ai by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. this work requires a relentless drive to solve complex…"
+    },
+    {
+      "id": "greenhouse:okta:8458121",
+      "title": "Staff Site Reliability Engineer",
+      "company": "Okta",
+      "industries": [
+        "cybersecurity"
+      ],
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "engineering"
+      ],
+      "roles": [
+        "devops"
+      ],
+      "level": "staff",
+      "location": "Maryland Remote",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
       "tags": [
         "clearance"
       ],
@@ -57042,6 +56870,39 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-16",
       "snippet": "about the team openai’s applied ai engineering team helps organizations turn frontier ai capabilities into safe, reliable, and high-impact production systems. we work with customer executives, product and engineeriing teams, security leaders, and transformation teams to identify…"
+    },
+    {
+      "id": "ashby:openai:97b4f21e-6d86-49ee-bf98-0a40db0258ba",
+      "title": "Capture Manager",
+      "company": "OpenAI",
+      "industries": [
+        "ai",
+        "saas"
+      ],
+      "url": "https://jobs.ashbyhq.com/openai/97b4f21e-6d86-49ee-bf98-0a40db0258ba/application",
+      "source_ats": "ashby",
+      "umbrellas": [
+        "gtm"
+      ],
+      "roles": [
+        "business_development"
+      ],
+      "level": "manager",
+      "location": "Washington, DC",
+      "remote": false,
+      "workplace_type": "hybrid",
+      "location_type": "dmv_hybrid",
+      "tags": [
+        "clearance",
+        "public_sector"
+      ],
+      "department": "OpenAI for Gov",
+      "description_available": true,
+      "compensation": "$221K – $295K • Offers Equity",
+      "posted_at": "2026-12-16T14:35:46.534+00:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "about the team the openai for government team is a dynamic, mission-driven group leveraging frontier ai to transform how governments achieve their missions. our team works to empower public servants with secure, commercial and specialized national-security models that address…"
     },
     {
       "id": "ashby:openai:a7c93962-2e9c-44ec-98b0-600a9ecff0da",
@@ -59892,13 +59753,13 @@
       "snippet": "about pinterest: millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. at pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and…"
     },
     {
-      "id": "greenhouse:pinterest:8240355",
+      "id": "greenhouse:pinterest:8015543",
       "title": "Staff Machine Learning Engineer",
       "company": "Pinterest",
       "industries": [
         "consumer"
       ],
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543",
       "source_ats": "greenhouse",
       "umbrellas": [
         "engineering"
@@ -59912,10 +59773,10 @@
       "workplace_type": null,
       "location_type": "remote_us",
       "tags": [],
-      "department": "Consumer Engineering",
+      "department": "ATG",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-11-13T14:14:51-05:00",
+      "posted_at": "2026-11-06T16:55:10-05:00",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "about pinterest: millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. at pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and…"
@@ -61026,38 +60887,6 @@
       "snippet": "what you’ll be doing our customers run satellite missions on our software. failure isn't an option. as a forward deployed product engineer, you make sure our software holds up at the edge, where it matters most. you'll also spot what's missing, what could be simpler, and what…"
     },
     {
-      "id": "ashby:quindar:ab0f0994-3caf-4b52-b3c3-8bdaaf665134",
-      "title": "Platform Engineer",
-      "company": "Quindar",
-      "industries": [
-        "deftech"
-      ],
-      "url": "https://jobs.ashbyhq.com/quindar/ab0f0994-3caf-4b52-b3c3-8bdaaf665134/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "engineering"
-      ],
-      "roles": [
-        "devops"
-      ],
-      "level": "mid",
-      "location": "Denver, CO; Seattle, WA; Washington, DC; San Francisco, CA; Los Angeles, CA",
-      "remote": false,
-      "workplace_type": "hybrid",
-      "location_type": "dmv_hybrid",
-      "tags": [
-        "clearance",
-        "public_sector"
-      ],
-      "department": "Engineering",
-      "description_available": true,
-      "compensation": "$145K – $186K • Offers Equity",
-      "posted_at": "2026-10-24T01:04:57.263+00:00",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-12-16",
-      "snippet": "quindar quindar builds modern, cloud-native satellite mission operations software with a simple mission: to operate satellites like servers. our platform replaces fragmented, legacy ground systems with an integrated, automation-driven approach that brings modern software…"
-    },
-    {
       "id": "ashby:quora:5494e6a1-a973-46af-b9f3-57208eb91b52",
       "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
       "company": "Quora",
@@ -61174,6 +61003,38 @@
       "snippet": "[ quora is a privately held, \"remote-first\" company . this position can be performed remotely from multiple countries around the world. please visit careers.quora.com/eligible-countries for details regarding employment eligibility by country.] about quora: quora’s mission is to…"
     },
     {
+      "id": "ashby:radiant:f7f1e19e-80e3-442b-a6ea-b6a0f6cf6e1e",
+      "title": "HPC Infrastructure Site Reliability Engineer",
+      "company": "Radiant",
+      "industries": [
+        "deftech",
+        "american-dynamism"
+      ],
+      "url": "https://jobs.ashbyhq.com/radiant/f7f1e19e-80e3-442b-a6ea-b6a0f6cf6e1e/application",
+      "source_ats": "ashby",
+      "umbrellas": [
+        "engineering"
+      ],
+      "roles": [
+        "devops"
+      ],
+      "level": "mid",
+      "location": "Gloucester",
+      "remote": true,
+      "workplace_type": "remote",
+      "location_type": "remote_us",
+      "tags": [
+        "public_sector"
+      ],
+      "department": "Infrastructure Operations",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-11-26T11:43:34.880+00:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "about us we’re a fast-growing gpu-as-a-service provider, delivering scalable, high-performance compute infrastructure purpose-built for ai and hpc workloads. operating across global data centres, we run mission-critical environments where uptime, throughput, and ultra-low…"
+    },
+    {
       "id": "ashby:radiant:eb60329e-afc5-410e-93cd-93c4424cbadb",
       "title": "Head of Design",
       "company": "Radiant",
@@ -61204,6 +61065,38 @@
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "about our team: radiant is redefining how ai infrastructure is built. we design and operate ai-native infrastructure platforms engineered for sovereignty, performance, and scale — powering gpu-native workloads, multi-tenant control planes, and high-performance ai systems for the…"
+    },
+    {
+      "id": "ashby:radiant:084e5679-435e-4bd4-9a36-a17f5d47d574",
+      "title": "Platform Site Reliability Engineer",
+      "company": "Radiant",
+      "industries": [
+        "deftech",
+        "american-dynamism"
+      ],
+      "url": "https://jobs.ashbyhq.com/radiant/084e5679-435e-4bd4-9a36-a17f5d47d574/application",
+      "source_ats": "ashby",
+      "umbrellas": [
+        "engineering"
+      ],
+      "roles": [
+        "devops"
+      ],
+      "level": "mid",
+      "location": "Gloucester",
+      "remote": true,
+      "workplace_type": "remote",
+      "location_type": "remote_us",
+      "tags": [
+        "public_sector"
+      ],
+      "department": "Infrastructure Operations",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-11-26T11:42:57.963+00:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "about radiant radiant is redefining how ai infrastructure is built. we design and operate ai-native cloud platforms engineered for sovereignty, performance, and scale. our infrastructure powers gpu-native workloads, multi-tenant control planes, and high-performance ai systems…"
     },
     {
       "id": "greenhouse:raft:6239819004",
@@ -61590,6 +61483,35 @@
       "compensation": null,
       "posted_at": "2026-12-15T19:25:28-05:00",
       "first_seen": "2026-11-21",
+      "last_seen": "2026-12-16",
+      "snippet": "reddit is a community of communities. it’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. every day, reddit users submit, vote, and comment on the topics they care most about. with 100,000+ active…"
+    },
+    {
+      "id": "greenhouse:reddit:7131932",
+      "title": "Machine Learning Engineer",
+      "company": "Reddit",
+      "industries": [
+        "consumer"
+      ],
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7131932",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "engineering"
+      ],
+      "roles": [
+        "agentic"
+      ],
+      "level": "mid",
+      "location": "Remote - United States",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "Ads Product & Engineering",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T11:41:33-05:00",
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "reddit is a community of communities. it’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. every day, reddit users submit, vote, and comment on the topics they care most about. with 100,000+ active…"
     },
@@ -65369,7 +65291,7 @@
       "department": "Customer Success",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:22:30-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -65402,7 +65324,7 @@
       "department": "US Public Sector",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:25:34-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -65498,36 +65420,6 @@
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
     },
     {
-      "id": "greenhouse:samsara:7609147",
-      "title": "Account Executive, Mid Market (Northeast)",
-      "company": "Samsara",
-      "industries": [
-        "american-dynamism",
-        "saas"
-      ],
-      "url": "https://www.samsara.com/company/careers/roles/7609147?gh_jid=7609147",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "gtm"
-      ],
-      "roles": [
-        "sales"
-      ],
-      "level": "mid",
-      "location": "Remote - NY; Remote - US",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "US Mid Market AE2",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
-    },
-    {
       "id": "greenhouse:samsara:8304559",
       "title": "Account Executive, Mid Market (Northeast)",
       "company": "Samsara",
@@ -65558,14 +65450,14 @@
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
     },
     {
-      "id": "greenhouse:samsara:7609156",
-      "title": "Account Executive, Mid Market (Southeast)",
+      "id": "greenhouse:samsara:7609147",
+      "title": "Account Executive, Mid Market (Northeast)",
       "company": "Samsara",
       "industries": [
         "american-dynamism",
         "saas"
       ],
-      "url": "https://www.samsara.com/company/careers/roles/7609156?gh_jid=7609156",
+      "url": "https://www.samsara.com/company/careers/roles/7609147?gh_jid=7609147",
       "source_ats": "greenhouse",
       "umbrellas": [
         "gtm"
@@ -65574,7 +65466,7 @@
         "sales"
       ],
       "level": "mid",
-      "location": "Remote - US",
+      "location": "Remote - NY; Remote - US",
       "remote": true,
       "workplace_type": null,
       "location_type": "remote_us",
@@ -65605,6 +65497,36 @@
       ],
       "level": "mid",
       "location": "Remote - VA Metro; Remote - WV Metro",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "US Mid Market AE2",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-02T10:47:46-05:00",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-16",
+      "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
+    },
+    {
+      "id": "greenhouse:samsara:7609156",
+      "title": "Account Executive, Mid Market (Southeast)",
+      "company": "Samsara",
+      "industries": [
+        "american-dynamism",
+        "saas"
+      ],
+      "url": "https://www.samsara.com/company/careers/roles/7609156?gh_jid=7609156",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "gtm"
+      ],
+      "roles": [
+        "sales"
+      ],
+      "level": "mid",
+      "location": "Remote - US",
       "remote": true,
       "workplace_type": null,
       "location_type": "remote_us",
@@ -65678,36 +65600,6 @@
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
     },
     {
-      "id": "greenhouse:samsara:7609057",
-      "title": "Account Executive, Mid Market (West)",
-      "company": "Samsara",
-      "industries": [
-        "american-dynamism",
-        "saas"
-      ],
-      "url": "https://www.samsara.com/company/careers/roles/7609057?gh_jid=7609057",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "gtm"
-      ],
-      "roles": [
-        "sales"
-      ],
-      "level": "mid",
-      "location": "Remote - US",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "US Mid Market AE2",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
-    },
-    {
       "id": "greenhouse:samsara:8304430",
       "title": "Account Executive, Mid Market (West)",
       "company": "Samsara",
@@ -65725,6 +65617,36 @@
       ],
       "level": "mid",
       "location": "Remote - Denver; Remote - Seattle",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "US Mid Market AE2",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-02T10:47:46-05:00",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-16",
+      "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
+    },
+    {
+      "id": "greenhouse:samsara:7609057",
+      "title": "Account Executive, Mid Market (West)",
+      "company": "Samsara",
+      "industries": [
+        "american-dynamism",
+        "saas"
+      ],
+      "url": "https://www.samsara.com/company/careers/roles/7609057?gh_jid=7609057",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "gtm"
+      ],
+      "roles": [
+        "sales"
+      ],
+      "level": "mid",
+      "location": "Remote - US",
       "remote": true,
       "workplace_type": null,
       "location_type": "remote_us",
@@ -66096,7 +66018,7 @@
       "department": "Customer Success",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:22:30-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66126,7 +66048,7 @@
       "department": "Revenue Operations",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:24:41-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66156,7 +66078,7 @@
       "department": "Sales Engineering",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:21:36-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66186,7 +66108,7 @@
       "department": "Revenue Operations",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:24:09-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66314,14 +66236,14 @@
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
     },
     {
-      "id": "greenhouse:samsara:8141688",
+      "id": "greenhouse:samsara:8139049",
       "title": "Enterprise Customer Success Manager",
       "company": "Samsara",
       "industries": [
         "american-dynamism",
         "saas"
       ],
-      "url": "https://www.samsara.com/company/careers/roles/8141688?gh_jid=8141688",
+      "url": "https://www.samsara.com/company/careers/roles/8139049?gh_jid=8139049",
       "source_ats": "greenhouse",
       "umbrellas": [
         "customer"
@@ -66339,7 +66261,7 @@
       "description_available": true,
       "compensation": null,
       "posted_at": "2026-12-02T10:47:46-05:00",
-      "first_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
     },
@@ -66432,7 +66354,7 @@
       "department": "Sales Engineering",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:25:26-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66462,7 +66384,7 @@
       "department": "Sales Engineering",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-15T16:39:44-05:00",
+      "posted_at": "2026-12-16T12:27:23-05:00",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66552,7 +66474,7 @@
       "department": "Sales Engineering",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T07:26:07-05:00",
+      "posted_at": "2026-12-16T12:27:15-05:00",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66612,7 +66534,7 @@
       "department": "People Experience",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:21:49-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66794,7 +66716,7 @@
       "department": "Legal",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:22:32-05:00",
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66824,7 +66746,7 @@
       "department": "Platform",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:25:43-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66854,7 +66776,7 @@
       "department": "Platform",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:24:07-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66884,7 +66806,7 @@
       "department": "Supply Chain",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-08T11:43:40-05:00",
+      "posted_at": "2026-12-16T12:26:17-05:00",
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -66974,7 +66896,7 @@
       "department": "Communications",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:25:14-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -67004,7 +66926,7 @@
       "department": "Customer Success",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:24:36-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -67036,7 +66958,7 @@
       "department": "Revenue Operations",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:25:59-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -67066,7 +66988,7 @@
       "department": "Partner Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-12T05:04:14-05:00",
+      "posted_at": "2026-12-16T12:26:37-05:00",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -67126,7 +67048,7 @@
       "department": "Platform",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:21:40-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -67156,7 +67078,7 @@
       "department": "Platform",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:24:05-05:00",
       "first_seen": "2026-11-24",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -67188,7 +67110,7 @@
       "department": "Customer Success",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-02T10:47:46-05:00",
+      "posted_at": "2026-12-16T12:23:49-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -67218,7 +67140,37 @@
       "department": "Supply Chain",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-08T11:51:18-05:00",
+      "posted_at": "2026-12-16T12:25:07-05:00",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-16",
+      "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
+    },
+    {
+      "id": "greenhouse:samsara:8281716",
+      "title": "Technical Account Manager",
+      "company": "Samsara",
+      "industries": [
+        "american-dynamism",
+        "saas"
+      ],
+      "url": "https://www.samsara.com/company/careers/roles/8281716?gh_jid=8281716",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "customer"
+      ],
+      "roles": [
+        "customer_success"
+      ],
+      "level": "manager",
+      "location": "Remote - US; USA",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "Support",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T12:24:26-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
@@ -67248,38 +67200,8 @@
       "department": "Support",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T19:00:01-05:00",
+      "posted_at": "2026-12-16T12:24:28-05:00",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16",
-      "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
-    },
-    {
-      "id": "greenhouse:samsara:8281716",
-      "title": "Technical Account Manager",
-      "company": "Samsara",
-      "industries": [
-        "american-dynamism",
-        "saas"
-      ],
-      "url": "https://www.samsara.com/company/careers/roles/8281716?gh_jid=8281716",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "customer"
-      ],
-      "roles": [
-        "customer_success"
-      ],
-      "level": "manager",
-      "location": "Remote - US; USA",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Support",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-08T04:18:47-05:00",
-      "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are samsara (nyse: iot) is the pioneer of the connected operations™ cloud, which is a platform that enables organizations that depend on physical operations to harness internet of things (iot) data to develop actionable insights and improve their operations. at samsara,…"
     },
@@ -70073,36 +69995,6 @@
       "snippet": "sentilink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. the problems we work on are challenging, and solving them takes deep…"
     },
     {
-      "id": "ashby:sentilink:cf18ff52-74f0-4d8b-9399-bdc0c55ad336",
-      "title": "Strategic Customer Success Manager",
-      "company": "SentiLink",
-      "industries": [
-        "saas",
-        "fintech"
-      ],
-      "url": "https://jobs.ashbyhq.com/sentilink/cf18ff52-74f0-4d8b-9399-bdc0c55ad336/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "customer"
-      ],
-      "roles": [
-        "customer_success"
-      ],
-      "level": "manager",
-      "location": "United States",
-      "remote": true,
-      "workplace_type": "remote",
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Revenue",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-07-22T00:05:10.332+00:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "sentilink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. the problems we work on are challenging, and solving them takes deep…"
-    },
-    {
       "id": "greenhouse:sentinellabs:7993160003",
       "title": "Account Executive, SMB (Midwest)",
       "company": "SentinelOne",
@@ -70487,35 +70379,6 @@
       "snippet": "our purpose at sentinelone, we are driven by a clear purpose: to give the advantage to those who secure our future. as ai reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever. when you join sentinelone, your…"
     },
     {
-      "id": "greenhouse:sentinellabs:8008762003",
-      "title": "Senior Technical Program Manager",
-      "company": "SentinelOne",
-      "industries": [
-        "cybersecurity"
-      ],
-      "url": "https://www.sentinelone.com/jobs/?gh_jid=8008762003",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "program"
-      ],
-      "roles": [
-        "technical_program_manager"
-      ],
-      "level": "manager",
-      "location": "United States - Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "14000 GSS Ops",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-15T12:00:08-05:00",
-      "first_seen": "2026-10-14",
-      "last_seen": "2026-12-16",
-      "snippet": "our purpose at sentinelone, we are driven by a clear purpose: to give the advantage to those who secure our future. as ai reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever. when you join sentinelone, your…"
-    },
-    {
       "id": "greenhouse:sentinellabs:7997067003",
       "title": "Solutions Engineer, SLED (South)",
       "company": "SentinelOne",
@@ -70603,35 +70466,6 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:38:47-05:00",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "our purpose at sentinelone, we are driven by a clear purpose: to give the advantage to those who secure our future. as ai reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever. when you join sentinelone, your…"
-    },
-    {
-      "id": "greenhouse:sentinellabs:7805775003",
-      "title": "Staff AI Platform Engineer",
-      "company": "SentinelOne",
-      "industries": [
-        "cybersecurity"
-      ],
-      "url": "https://www.sentinelone.com/jobs/?gh_jid=7805775003",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "engineering"
-      ],
-      "roles": [
-        "devops"
-      ],
-      "level": "staff",
-      "location": "United States - Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "65000 IT Enterprise Applications",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-10T17:38:47-05:00",
-      "first_seen": "2026-10-14",
       "last_seen": "2026-12-16",
       "snippet": "our purpose at sentinelone, we are driven by a clear purpose: to give the advantage to those who secure our future. as ai reshapes how organizations build, operate, and innovate, the responsibility to protect them becomes more critical than ever. when you join sentinelone, your…"
     },
@@ -71229,38 +71063,6 @@
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-16",
       "snippet": "shield ai is a venture-backed defense-tech company with the mission of protecting service members and civilians with intelligent systems. its products include hivemind autonomy software, v-bat and x-bat aircraft, and aechelon simulation and synthetic reality technologies. with…"
-    },
-    {
-      "id": "ashby:shield:526b0a65-9fe8-4476-95a3-68f734a76f1d",
-      "title": "Sr. Staff Technical Program Manager",
-      "company": "Shield AI",
-      "industries": [
-        "deftech"
-      ],
-      "url": "https://jobs.ashbyhq.com/shield/526b0a65-9fe8-4476-95a3-68f734a76f1d/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "program"
-      ],
-      "roles": [
-        "technical_program_manager"
-      ],
-      "level": "manager",
-      "location": "San Diego, CA, US; Arlington, VA, US; Dallas, TX, US",
-      "remote": false,
-      "workplace_type": null,
-      "location_type": "dmv_onsite",
-      "tags": [
-        "clearance",
-        "public_sector"
-      ],
-      "department": "Corporate",
-      "description_available": true,
-      "compensation": "$158,560 – $237,840 • Offers Equity • Offers Bonus",
-      "posted_at": "2026-11-23T15:56:01.052+00:00",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-16",
-      "snippet": "the role requires enough technical depth to challenge assumptions, pressure-test architecture and accreditation approaches, spot delivery risks before technical teams do, and hold engineers, vendors, and integrators accountable. while not the architect, this person is expected…"
     },
     {
       "id": "ashby:shield:27e05a69-9125-4c1d-832a-972a1de61233",
@@ -72714,8 +72516,8 @@
       "tags": [],
       "department": "Go-to-Market",
       "description_available": true,
-      "compensation": "$190K – $250K • Offers Equity • Offers Commission",
-      "posted_at": "2026-10-26T23:36:08.076+00:00",
+      "compensation": null,
+      "posted_at": "2026-12-16T15:22:34.791+00:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "about us socket helps devs and security teams ship faster by cutting out security busywork. thousands of orgs use socket to safely find, audit, and manage open source code. our customers - from anthropic to xai, and figma to vercel - love socket (just check out their tweets to…"
@@ -73720,35 +73522,6 @@
       "snippet": "account executive, dach, commercial (existing business) about stripe stripe is a financial infrastructure platform for businesses. millions of companies, from the world’s largest enterprises to the most ambitious startups, use stripe to accept payments, grow their revenue, and…"
     },
     {
-      "id": "greenhouse:stripe:8110261",
-      "title": "Account Executive, Enterprise - Hunter",
-      "company": "Stripe",
-      "industries": [
-        "fintech"
-      ],
-      "url": "https://stripe.com/jobs/search?gh_jid=8110261",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "gtm"
-      ],
-      "roles": [
-        "sales"
-      ],
-      "level": "mid",
-      "location": "San Francisco, Seattle, Remote",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "1175 Enterprise - Account Executives (NA)",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-15T17:31:44-05:00",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
-      "snippet": "who we are about stripe stripe is a financial infrastructure platform for businesses. millions of companies—from the world’s largest enterprises to the most ambitious startups—use stripe to accept payments, grow their revenue, and accelerate new business opportunities. our…"
-    },
-    {
       "id": "greenhouse:stripe:7930343",
       "title": "Account Executive, Enterprise - Hunter",
       "company": "Stripe",
@@ -73774,6 +73547,35 @@
       "compensation": null,
       "posted_at": "2026-12-15T17:31:43-05:00",
       "first_seen": "2026-12-04",
+      "last_seen": "2026-12-16",
+      "snippet": "who we are about stripe stripe is a financial infrastructure platform for businesses. millions of companies—from the world’s largest enterprises to the most ambitious startups—use stripe to accept payments, grow their revenue, and accelerate new business opportunities. our…"
+    },
+    {
+      "id": "greenhouse:stripe:8110261",
+      "title": "Account Executive, Enterprise - Hunter",
+      "company": "Stripe",
+      "industries": [
+        "fintech"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8110261",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "gtm"
+      ],
+      "roles": [
+        "sales"
+      ],
+      "level": "mid",
+      "location": "San Francisco, Seattle, Remote",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "1175 Enterprise - Account Executives (NA)",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-15T17:31:44-05:00",
+      "first_seen": "2026-12-11",
       "last_seen": "2026-12-16",
       "snippet": "who we are about stripe stripe is a financial infrastructure platform for businesses. millions of companies—from the world’s largest enterprises to the most ambitious startups—use stripe to accept payments, grow their revenue, and accelerate new business opportunities. our…"
     },
@@ -73808,7 +73610,7 @@
     },
     {
       "id": "greenhouse:stripe:8316059",
-      "title": "Account Executive, Product Sales (Terminal), Enterprise Retail",
+      "title": "Account Executive, Product Sales (Terminal), Enterprise",
       "company": "Stripe",
       "industries": [
         "fintech"
@@ -73830,7 +73632,7 @@
       "department": "1640 Product Sales - Payments",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-15T17:31:49-05:00",
+      "posted_at": "2026-12-16T10:49:24-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "who we are stripe is a financial infrastructure platform for businesses. millions of companies—from the world’s largest enterprises to the most ambitious startups—use stripe to accept payments, grow their revenue, and accelerate new business opportunities. our mission is to…"
@@ -73894,6 +73696,35 @@
       "snippet": "who we are about stripe stripe is a financial infrastructure platform for businesses. millions of companies - from the world’s largest enterprises to the most ambitious startups - use stripe to accept payments, grow their revenue, and accelerate new business opportunities. our…"
     },
     {
+      "id": "greenhouse:stripe:7584016",
+      "title": "Event Strategy & Operations Manager",
+      "company": "Stripe",
+      "industries": [
+        "fintech"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=7584016",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "growth"
+      ],
+      "roles": [
+        "strategy_ops"
+      ],
+      "level": "manager",
+      "location": "San Francisco, Seattle, New York, Chicago, Remote in the US",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "2315 Marketing - Marketing Operations",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T09:47:53-05:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "who we are about stripe stripe is a financial infrastructure platform for businesses. millions of companies—from the world's largest enterprises to the most ambitious startups—use stripe to accept payments, grow their revenue, and accelerate new business opportunities. our…"
+    },
+    {
       "id": "greenhouse:stripe:7747640",
       "title": "Forward Deployed AI Accelerator, Marketing",
       "company": "Stripe",
@@ -73921,6 +73752,36 @@
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-16",
       "snippet": "who we are about stripe stripe is a financial infrastructure platform for businesses. millions of companies — from the world's largest enterprises to the most ambitious startups — use stripe to accept payments, grow their revenue, and accelerate new business opportunities. our…"
+    },
+    {
+      "id": "greenhouse:stripe:8486956",
+      "title": "GTM Business Operations, Manager",
+      "company": "Stripe",
+      "industries": [
+        "fintech"
+      ],
+      "url": "https://stripe.com/jobs/search?gh_jid=8486956",
+      "source_ats": "greenhouse",
+      "umbrellas": [
+        "growth"
+      ],
+      "roles": [
+        "growth",
+        "strategy_ops"
+      ],
+      "level": "manager",
+      "location": "Chicago, Remote",
+      "remote": true,
+      "workplace_type": null,
+      "location_type": "remote_us",
+      "tags": [],
+      "department": "1520 Sales Operations (SS&O)",
+      "description_available": true,
+      "compensation": null,
+      "posted_at": "2026-12-16T11:54:38-05:00",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "snippet": "who we are about stripe stripe is a financial infrastructure platform for businesses. millions of companies—from the world’s largest enterprises to the most ambitious startups—use stripe to accept payments, grow their revenue, and accelerate new business opportunities. our…"
     },
     {
       "id": "greenhouse:stripe:8397979",
@@ -75576,7 +75437,7 @@
       "department": "Product",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-03",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75605,7 +75466,7 @@
       "department": "Customer Success",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75634,7 +75495,7 @@
       "department": "Product",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-15T20:22:34-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75663,7 +75524,7 @@
       "department": "Design",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75692,7 +75553,7 @@
       "department": "Product",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-06",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75721,7 +75582,7 @@
       "department": "Product",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-06",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75750,7 +75611,7 @@
       "department": "Product",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-07",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75779,7 +75640,7 @@
       "department": "Operations",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75808,7 +75669,7 @@
       "department": "Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75837,7 +75698,7 @@
       "department": "Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75866,7 +75727,7 @@
       "department": "Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75895,7 +75756,7 @@
       "department": "Sales",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T17:13:20-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -75924,7 +75785,7 @@
       "department": "Product",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-15T13:18:43-05:00",
+      "posted_at": "2026-12-16T11:13:51-05:00",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "thank you for considering tailscale. if this job description resonates with you, please apply. frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. we encourage…"
@@ -76403,13 +76264,13 @@
       "snippet": "note: this role is hybrid in office 3 days per week the basics our product management team is actively seeking a product manager for platform to join our passionate, driven and fast-paced team. in this role you will be responsible for the development and business success of…"
     },
     {
-      "id": "greenhouse:tanium:8282118",
+      "id": "greenhouse:tanium:8275598",
       "title": "Senior Software Engineer, DevOps",
       "company": "Tanium",
       "industries": [
         "saas"
       ],
-      "url": "https://job-boards.greenhouse.io/tanium/jobs/8282118",
+      "url": "https://job-boards.greenhouse.io/tanium/jobs/8275598",
       "source_ats": "greenhouse",
       "umbrellas": [
         "engineering"
@@ -76426,8 +76287,8 @@
       "department": "Engineering - Shared Services",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-11T16:49:37-05:00",
-      "first_seen": "2026-12-15",
+      "posted_at": "2026-12-11T16:49:25-05:00",
+      "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
       "snippet": "the basics as a tanium senior software engineer, devops, you will be designing and managing systems, tools, and infrastructure to enable the entire engineering org to deliver code to our customers consistently, rapidly, safely, and reliably . what you’ll do work alongside a…"
     },
@@ -76722,35 +76583,6 @@
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "about teleport don't wait for the future of infrastructure. be part of it. teleport is the ai infrastructure identity company. we're solving one of the hardest problems in security: giving every human, machine, workload, and ai agent a cryptographically secured identity,…"
-    },
-    {
-      "id": "ashby:temporal:255057fe-6618-4d6a-8b80-090ce34b7228",
-      "title": "AI-Native Staff Product Designer, AI + Compute",
-      "company": "Temporal",
-      "industries": [
-        "saas"
-      ],
-      "url": "https://jobs.ashbyhq.com/temporal/255057fe-6618-4d6a-8b80-090ce34b7228/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "design"
-      ],
-      "roles": [
-        "product_designer"
-      ],
-      "level": "staff",
-      "location": "United States (Remote); Seattle, Washington; San Francisco, California",
-      "remote": true,
-      "workplace_type": "remote",
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Product",
-      "description_available": true,
-      "compensation": "$153.6K – $252K • Offers Equity • Multiple Ranges",
-      "posted_at": "2026-11-20T16:28:11.992+00:00",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-16",
-      "snippet": "role summary as ai agents move into production, they need a foundation that keeps them running through failures, retries, and long waits. temporal is that foundation, and building ai-native experiences on top of it is paramount to where we are headed. we're looking for a…"
     },
     {
       "id": "ashby:temporal:1de07f39-3c58-4303-bd38-8759baf64750",
@@ -77822,7 +77654,7 @@
     },
     {
       "id": "ashby:thyme-care:ae170ba4-6f59-4423-895e-a798f5769bd9",
-      "title": "Principal Product Manager, Strategic Initiatives",
+      "title": "Principal Product Manager, Clinical Decision Support",
       "company": "Thyme Care",
       "industries": [
         "healthtech"
@@ -78211,38 +78043,6 @@
       "compensation": null,
       "posted_at": "2026-12-10T17:54:07-05:00",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "snippet": "space is a warfighting domain. true anomaly seeks those with the talent and ambition to build the technology that secures it. our mission true anomaly delivers decisive capabilities for space superiority. we build autonomous spacecraft, advanced payloads, mission software, and…"
-    },
-    {
-      "id": "greenhouse:trueanomalyinc:5092038007",
-      "title": "Senior Software Engineer, Full Stack",
-      "company": "True Anomaly",
-      "industries": [
-        "deftech"
-      ],
-      "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092038007",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "engineering"
-      ],
-      "roles": [
-        "full_stack"
-      ],
-      "level": "senior",
-      "location": "Denver, CO; Long Beach, CA; Washington, DC",
-      "remote": false,
-      "workplace_type": null,
-      "location_type": "dmv_onsite",
-      "tags": [
-        "clearance",
-        "public_sector"
-      ],
-      "department": "Mosaic Software",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-10T17:54:07-05:00",
-      "first_seen": "2026-11-23",
       "last_seen": "2026-12-16",
       "snippet": "space is a warfighting domain. true anomaly seeks those with the talent and ambition to build the technology that secures it. our mission true anomaly delivers decisive capabilities for space superiority. we build autonomous spacecraft, advanced payloads, mission software, and…"
     },
@@ -79919,7 +79719,7 @@
     },
     {
       "id": "greenhouse:waymo:8047200",
-      "title": "External Field Operations Audit- Remediation Program Manager",
+      "title": "External Safety Operations Audit- Remediation Program Manager - Autonomous Vehicles (AVs)",
       "company": "Waymo",
       "industries": [
         "ai",
@@ -79942,7 +79742,7 @@
       "department": "PVEO (KPL)",
       "description_available": true,
       "compensation": null,
-      "posted_at": "2026-12-10T03:18:28-05:00",
+      "posted_at": "2026-12-16T13:22:16-05:00",
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-16",
       "snippet": "waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. since its start as the google self-driving car project in 2009, waymo has focused on building the waymo driver—the world's most experienced driver™—to improve access to…"
@@ -80407,35 +80207,6 @@
       "snippet": "product manager, core you'll own core capabilities xbow customers rely on: how they configure security tests and set scope and how results and reports explain what xbow did. as the product grows, you'll improve the defaults, validation and product concepts these capabilities…"
     },
     {
-      "id": "ashby:xbowcareers:f87d8c70-fd9c-4a20-af55-fc556d6fd30d",
-      "title": "Product Manager, Enterprise Integrations and API",
-      "company": "XBOW",
-      "industries": [
-        "cybersecurity"
-      ],
-      "url": "https://jobs.ashbyhq.com/xbowcareers/f87d8c70-fd9c-4a20-af55-fc556d6fd30d/application",
-      "source_ats": "ashby",
-      "umbrellas": [
-        "product"
-      ],
-      "roles": [
-        "product_manager"
-      ],
-      "level": "manager",
-      "location": "Europe (Remote); US East Coast",
-      "remote": true,
-      "workplace_type": "remote",
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Product",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-11-30T17:10:44.308+00:00",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-16",
-      "snippet": "about xbow xbow is a leader in autonomous offensive security. in june 2025, xbow became the first autonomous system to reach no. 1 on hackerone’s u.s. leaderboard. it later reached no. 1 globally. in its march 2026 patch tuesday release, microsoft credited xbow for a critical…"
-    },
-    {
       "id": "greenhouse:yubico:4323239009",
       "title": "Channel Account Manager",
       "company": "Yubico",
@@ -80858,36 +80629,6 @@
       "snippet": "zscaler (nasdaq: zs) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. the zscaler zero trust exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and…"
     },
     {
-      "id": "greenhouse:zscaler:5278545007",
-      "title": "Principal Product Manager",
-      "company": "Zscaler",
-      "industries": [
-        "cybersecurity",
-        "saas"
-      ],
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278545007",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "product"
-      ],
-      "roles": [
-        "product_manager"
-      ],
-      "level": "manager",
-      "location": "Remote - USA",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "Red Canary Product Management",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-14T16:21:56-05:00",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-16",
-      "snippet": "zscaler (nasdaq: zs) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. the zscaler zero trust exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and…"
-    },
-    {
       "id": "greenhouse:zscaler:5226899007",
       "title": "Principal Sales Engineer - Federal",
       "company": "Zscaler",
@@ -81287,36 +81028,6 @@
       "snippet": "zscaler (nasdaq: zs) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. the zscaler zero trust exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and…"
     },
     {
-      "id": "greenhouse:zscaler:5275347007",
-      "title": "Sr. Staff Applied AI Engineer, GTM",
-      "company": "Zscaler",
-      "industries": [
-        "cybersecurity",
-        "saas"
-      ],
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5275347007",
-      "source_ats": "greenhouse",
-      "umbrellas": [
-        "engineering"
-      ],
-      "roles": [
-        "agentic"
-      ],
-      "level": "staff",
-      "location": "Remote - USA; Santa Clara, California, USA",
-      "remote": true,
-      "workplace_type": null,
-      "location_type": "remote_us",
-      "tags": [],
-      "department": "IT Data Strategy",
-      "description_available": true,
-      "compensation": null,
-      "posted_at": "2026-12-14T16:21:56-05:00",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-12-16",
-      "snippet": "zscaler (nasdaq: zs) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. the zscaler zero trust exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and…"
-    },
-    {
       "id": "greenhouse:zscaler:5298629007",
       "title": "Staff DevOps Engineer - Platform Engineering (AI Security)",
       "company": "Zscaler",
@@ -81363,7 +81074,7 @@
         "sales"
       ],
       "level": "mid",
-      "location": "Remote",
+      "location": "Remote - USA",
       "remote": false,
       "workplace_type": "onsite",
       "location_type": "remote_us",
