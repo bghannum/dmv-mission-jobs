@@ -116,7 +116,7 @@
       "ats": "greenhouse",
       "identifier": "okta",
       "ok": true,
-      "count": 314,
+      "count": 313,
       "error": null,
       "matched": 122,
       "dropped_out_of_area": 97
@@ -976,7 +976,7 @@
       "ats": "ashby",
       "identifier": "snowflake",
       "ok": true,
-      "count": 399,
+      "count": 398,
       "error": null,
       "matched": 116,
       "dropped_out_of_area": 113
@@ -1328,7 +1328,7 @@
       "ats": "greenhouse",
       "identifier": "andurilindustries",
       "ok": true,
-      "count": 2649,
+      "count": 2648,
       "error": null,
       "matched": 306,
       "dropped_out_of_area": 252
@@ -2188,7 +2188,7 @@
       "ats": "greenhouse",
       "identifier": "flexport",
       "ok": true,
-      "count": 231,
+      "count": 232,
       "error": null,
       "matched": 49,
       "dropped_out_of_area": 49
@@ -3308,7 +3308,7 @@
       "ats": "greenhouse",
       "identifier": "pinterest",
       "ok": true,
-      "count": 136,
+      "count": 135,
       "error": null,
       "matched": 51,
       "dropped_out_of_area": 28
@@ -3578,7 +3578,7 @@
       "ats": "greenhouse",
       "identifier": "robinhood",
       "ok": true,
-      "count": 218,
+      "count": 217,
       "error": null,
       "matched": 54,
       "dropped_out_of_area": 54
@@ -3588,7 +3588,7 @@
       "ats": "greenhouse",
       "identifier": "roblox",
       "ok": true,
-      "count": 255,
+      "count": 254,
       "error": null,
       "matched": 42,
       "dropped_out_of_area": 42
@@ -3638,10 +3638,10 @@
       "ats": "greenhouse",
       "identifier": "samsara",
       "ok": true,
-      "count": 314,
+      "count": 313,
       "error": null,
       "matched": 157,
-      "dropped_out_of_area": 89
+      "dropped_out_of_area": 90
     },
     {
       "company": "Sandbox VR",
@@ -4268,7 +4268,7 @@
       "ats": "greenhouse",
       "identifier": "waymo",
       "ok": true,
-      "count": 304,
+      "count": 303,
       "error": null,
       "matched": 70,
       "dropped_out_of_area": 67
@@ -4406,7 +4406,7 @@
   ],
   "any_failures": true,
   "drop_out_of_area": true,
-  "dropped_out_of_area": 5956,
+  "dropped_out_of_area": 5957,
   "ambiguous_locations": [
     {
       "company": "Chainguard",
@@ -4748,17 +4748,17 @@
   },
   "last_run_by_ats": {
     "workday": "2026-11-22T21:19:49.452177+00:00",
-    "rippling": "2026-12-25T17:39:27.680071+00:00",
-    "greenhouse": "2026-12-25T17:39:27.680071+00:00",
-    "lever": "2026-12-25T17:39:27.680071+00:00",
-    "ashby": "2026-12-25T17:39:27.680071+00:00"
+    "rippling": "2026-12-26T16:56:24.162509+00:00",
+    "greenhouse": "2026-12-26T16:56:24.162509+00:00",
+    "lever": "2026-12-26T16:56:24.162509+00:00",
+    "ashby": "2026-12-26T16:56:24.162509+00:00"
   },
   "local_only_ats": [
     "workday"
   ],
-  "generated_at": "2026-12-25T17:39:27.974612+00:00",
-  "prior_job_count": 1515,
-  "fresh_job_count": 1475,
-  "total_job_count": 1512,
+  "generated_at": "2026-12-26T16:56:24.640211+00:00",
+  "prior_job_count": 1512,
+  "fresh_job_count": 1474,
+  "total_job_count": 1511,
   "shrink_blocked": false
 }
